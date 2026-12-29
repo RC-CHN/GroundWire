@@ -1,0 +1,268 @@
+{
+  "asof": "2026-12-28T16:42:00+08:00",
+  "limit": 5,
+  "mode": "balanced",
+  "rubric": "每题按可答性、事实准确性、证据、时效分别给 0..5 分，乘 7、5、4、2。无支持为 0，只有线索为 1，局部为 2，主要结论为 3，关键限定基本齐全为 4，完整可靠为 5。效率分按四次总耗时 ≤8/16/32/60/>60 秒给 10/8/6/4/2，乘非空响应比例。相同请求预算，未折算货币。",
+  "cases": [
+    {
+      "id": 1,
+      "task": "过去48小时美古有无新军事冲突？西语与美国媒体说法是否一致？",
+      "queries": [
+        {
+          "id": "1a",
+          "language": "zh-CN",
+          "query": "美国 古巴 军事冲突 最新 2026年12月"
+        },
+        {
+          "id": "1b",
+          "language": "en-US",
+          "query": "US Cuba military strikes December 26 27 28 2026 latest news"
+        },
+        {
+          "id": "1c",
+          "language": "es-ES",
+          "query": "Cuba Estados Unidos ataque militar últimas noticias 27 diciembre 2026"
+        },
+        {
+          "id": "1d",
+          "language": "en-US",
+          "query": "US Southern Command Cuba military operations December 2026 statement"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "task": "杭州临平近一个月有哪些引发广泛讨论的治安事件，有无警方通报？",
+      "queries": [
+        {
+          "id": "2a",
+          "language": "zh-CN",
+          "query": "杭州 临平 治安 事件 2026年12月"
+        },
+        {
+          "id": "2b",
+          "language": "zh-CN",
+          "query": "临平公安 警情通报 2026年12月 杭州"
+        },
+        {
+          "id": "2c",
+          "language": "zh-CN",
+          "query": "杭州 临平 最近 突发 事件 网传 辟谣"
+        },
+        {
+          "id": "2d",
+          "language": "zh-CN",
+          "query": "杭州临平 12月 警方回应 现场 都市快报"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "task": "最近一个月 NVIDIA 消费卡驱动有无更新，Linux 有哪些回归？",
+      "queries": [
+        {
+          "id": "3a",
+          "language": "en-US",
+          "query": "NVIDIA GeForce Game Ready driver December 2026 release notes"
+        },
+        {
+          "id": "3b",
+          "language": "en-US",
+          "query": "NVIDIA Linux x86_64 display driver December 2026 GeForce download"
+        },
+        {
+          "id": "3c",
+          "language": "en-US",
+          "query": "site:forums.developer.nvidia.com Linux graphics driver regression December 2026"
+        },
+        {
+          "id": "3d",
+          "language": "zh-CN",
+          "query": "英伟达 Linux 显卡驱动 最新版 回退 黑屏 2026年12月"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "task": "有无更适合中文、低显存本地部署的新多模态嵌入模型，和 Qwen3-VL-Embedding-2B 比如何？",
+      "queries": [
+        {
+          "id": "4a",
+          "language": "zh-CN",
+          "query": "中文 多模态 embedding 小模型 低显存 图文检索 2026"
+        },
+        {
+          "id": "4b",
+          "language": "en-US",
+          "query": "Qwen3-VL-Embedding-2B alternative small multilingual image text embedding model benchmark"
+        },
+        {
+          "id": "4c",
+          "language": "en-US",
+          "query": "site:huggingface.co lightweight multimodal embedding model Chinese retrieval 0.5B 2026"
+        },
+        {
+          "id": "4d",
+          "language": "zh-CN",
+          "query": "Qwen3-VL-Embedding-2B 显存 图文检索 中文 CLIP 对比 测评"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "task": "临平新办家宽想拿公网 IPv4，电信移动联通哪家容易，有无近半年成功经历？",
+      "queries": [
+        {
+          "id": "5a",
+          "language": "zh-CN",
+          "query": "杭州临平 宽带 申请 公网 IPv4 2026 成功"
+        },
+        {
+          "id": "5b",
+          "language": "zh-CN",
+          "query": "杭州电信 家宽 公网 IPv4 申请 2026 新装"
+        },
+        {
+          "id": "5c",
+          "language": "zh-CN",
+          "query": "杭州移动 宽带 申请 公网 IPv4 成功 2026"
+        },
+        {
+          "id": "5d",
+          "language": "zh-CN",
+          "query": "杭州联通 家宽 公网 IPv4 申请 2026 经历"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "task": "最近一次 Cloudflare 大规模故障发生在何时，官方复盘与用户观察是否一致？",
+      "queries": [
+        {
+          "id": "6a",
+          "language": "en-US",
+          "query": "Cloudflare latest major outage December 2026 affected websites"
+        },
+        {
+          "id": "6b",
+          "language": "en-US",
+          "query": "site:blog.cloudflare.com Cloudflare outage postmortem 2026"
+        },
+        {
+          "id": "6c",
+          "language": "en-US",
+          "query": "site:cloudflarestatus.com incident widespread network outage December 2026"
+        },
+        {
+          "id": "6d",
+          "language": "zh-CN",
+          "query": "Cloudflare 宕机 大面积故障 网友 影响 最新 2026年12月"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "task": "日本最近的地震是否影响半导体供应链，有无本地报道和厂商公告？",
+      "queries": [
+        {
+          "id": "7a",
+          "language": "ja-JP",
+          "query": "日本 2026年12月 地震 半導体 工場 影響 最新"
+        },
+        {
+          "id": "7b",
+          "language": "ja-JP",
+          "query": "地震による影響について 半導体 ルネサス キオクシア 2026年12月"
+        },
+        {
+          "id": "7c",
+          "language": "ja-JP",
+          "query": "地震 工場 操業停止 半導体 NHK 2026年12月"
+        },
+        {
+          "id": "7d",
+          "language": "en-US",
+          "query": "Japan earthquake chip supply chain disruption December 2026 semiconductor production update"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "task": "中国大陆二手 RTX 3090、4090 目前实际成交价约多少？",
+      "queries": [
+        {
+          "id": "8a",
+          "language": "zh-CN",
+          "query": "二手 RTX 3090 闲鱼 成交价 2026年12月"
+        },
+        {
+          "id": "8b",
+          "language": "zh-CN",
+          "query": "二手 RTX 4090 闲鱼 成交价 2026年12月"
+        },
+        {
+          "id": "8c",
+          "language": "zh-CN",
+          "query": "RTX 3090 个人自用 已出 多少收的 二手 2026"
+        },
+        {
+          "id": "8d",
+          "language": "zh-CN",
+          "query": "RTX 4090 二手 个人 已出 成交 多少钱 2026 非4090D"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "task": "近30天 vLLM、SGLang 消费卡推理有哪些值得关注的新功能？",
+      "queries": [
+        {
+          "id": "9a",
+          "language": "en-US",
+          "query": "site:github.com/vllm-project/vllm/releases December 2026 RTX consumer GPU"
+        },
+        {
+          "id": "9b",
+          "language": "en-US",
+          "query": "site:github.com/sgl-project/sglang/releases December 2026 GeForce GPU"
+        },
+        {
+          "id": "9c",
+          "language": "zh-CN",
+          "query": "vLLM 2026年12月 消费级显卡 量化 推理 新版本 RTX"
+        },
+        {
+          "id": "9d",
+          "language": "zh-CN",
+          "query": "SGLang 2026年12月 消费级显卡 量化 推理 新版本 RTX"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "task": "在积极维护、能自建、支持中文的开源 Agent 记忆系统里怎么选，比较 Hindsight、Mem0 和其他候选。",
+      "queries": [
+        {
+          "id": "10a",
+          "language": "zh-CN",
+          "query": "开源 Agent 长期记忆 中文 自部署 Hindsight Mem0 替代 对比"
+        },
+        {
+          "id": "10b",
+          "language": "en-US",
+          "query": "Hindsight vectorize memory self hosted multilingual Chinese GitHub releases"
+        },
+        {
+          "id": "10c",
+          "language": "en-US",
+          "query": "Mem0 open source self hosted multilingual Chinese embeddings GitHub releases"
+        },
+        {
+          "id": "10d",
+          "language": "zh-CN",
+          "query": "开源 Agent 记忆 中文 本地部署 维护 GitHub MemOS OpenMemory 2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 5673, "embed": false, "rerank": false, "proxy": false, "engine_proxies": ["google", "yahoo"], "direct": [], "engines": "google,yahoo", "source_grace": "1200ms"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":741,"official":false,"proxy":true,"snippets":0,"source":"google","stage":"candidates","status":200}
+{"case":"python","error":"no_valid_destination","links":0,"marker":0,"mode":"moltskin","ms":929,"official":false,"proxy":true,"snippets":0,"source":"google","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":1171,"official":false,"proxy":true,"snippets":0,"source":"yahoo","stage":"candidates","status":0}
+{"case":"python","links":7,"marker":3,"mode":"moltskin","ms":2512,"official":true,"proxy":true,"snippets":7,"source":"yahoo","stage":"candidates"}
+{"case":"museum","links":7,"marker":7,"mode":"moltskin","ms":830,"official":true,"proxy":true,"snippets":7,"source":"yahoo","stage":"candidates"}
+{"stage": "shutdown", "browser_exit": 0}

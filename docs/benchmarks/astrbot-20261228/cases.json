@@ -1,0 +1,216 @@
+[
+  {
+    "split": "dev",
+    "query": "上海 私人小客车 合乘 意见 废止",
+    "patterns": [
+      "上海",
+      "合乘|顺风车",
+      "废止|失效|撤销"
+    ],
+    "id": 1,
+    "language": "zh-CN"
+  },
+  {
+    "split": "dev",
+    "query": "华为 手机 鸿蒙 系统",
+    "patterns": [
+      "华为|huawei",
+      "鸿蒙|harmonyos",
+      "手机|phone"
+    ],
+    "id": 2,
+    "language": "zh-CN"
+  },
+  {
+    "split": "dev",
+    "query": "ddr4 rdimm memory",
+    "patterns": [
+      "ddr4",
+      "rdimm",
+      "memory|内存|dimm"
+    ],
+    "id": 3,
+    "language": "en-US"
+  },
+  {
+    "split": "dev",
+    "query": "南京 长江大桥",
+    "patterns": [
+      "南京|nanjing",
+      "长江大桥|yangtze river bridge"
+    ],
+    "id": 4,
+    "language": "zh-CN"
+  },
+  {
+    "split": "dev",
+    "query": "Linux kernel",
+    "patterns": [
+      "linux",
+      "kernel|内核"
+    ],
+    "id": 5,
+    "language": "en-US"
+  },
+  {
+    "split": "dev",
+    "query": "三评西湖十景 碑记",
+    "patterns": [
+      "西湖",
+      "三评",
+      "碑记|碑文|碑亭"
+    ],
+    "id": 6,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "网络安全 产品 认证 公告",
+    "patterns": [
+      "网络安全",
+      "认证",
+      "产品|公告"
+    ],
+    "id": 7,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "汽车 改装 规定",
+    "patterns": [
+      "汽车|机动车",
+      "改装",
+      "规定|法规|登记|合法|管理"
+    ],
+    "id": 8,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "ARM system chip design",
+    "patterns": [
+      "(?<![a-z])arm(?![a-z])",
+      "chip|(?<![a-z])soc(?![a-z])|芯片",
+      "design|设计"
+    ],
+    "id": 9,
+    "language": "en-US"
+  },
+  {
+    "split": "test",
+    "query": "钱塘江大桥",
+    "patterns": [
+      "钱塘江大桥|qiantang river bridge"
+    ],
+    "id": 10,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "DDR4 DDR5 内存 价格",
+    "patterns": [
+      "ddr4",
+      "ddr5",
+      "价格|涨价|报价|涨幅"
+    ],
+    "id": 11,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "Intel Core 处理器 时间",
+    "patterns": [
+      "intel|英特尔",
+      "core|酷睿",
+      "发布|上市|时间|launch|release"
+    ],
+    "id": 12,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "AI 模型 2026",
+    "patterns": [
+      "(?<![a-z])ai(?![a-z])|人工智能",
+      "模型|model",
+      "2026"
+    ],
+    "id": 13,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "linux windows macOS support",
+    "patterns": [
+      "linux",
+      "windows",
+      "macos|mac os"
+    ],
+    "id": 14,
+    "language": "en-US"
+  },
+  {
+    "split": "test",
+    "query": "DDR4 RDIMM 服务器内存 价格",
+    "patterns": [
+      "ddr4",
+      "rdimm",
+      "价格|涨价|报价|涨幅"
+    ],
+    "id": 15,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "Android 系统",
+    "patterns": [
+      "android|安卓",
+      "系统|system"
+    ],
+    "id": 16,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "CPU BIOS",
+    "patterns": [
+      "cpu|处理器",
+      "bios"
+    ],
+    "id": 17,
+    "language": "en-US"
+  },
+  {
+    "split": "test",
+    "query": "SSD 模型",
+    "patterns": [
+      "ssd",
+      "模型|model"
+    ],
+    "id": 18,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "杭州 电子 大学 深圳",
+    "patterns": [
+      "杭州",
+      "电子",
+      "大学",
+      "深圳"
+    ],
+    "id": 19,
+    "language": "zh-CN"
+  },
+  {
+    "split": "test",
+    "query": "中国 信息 安全 CPU 公告",
+    "patterns": [
+      "中国",
+      "信息安全|安全",
+      "cpu|处理器"
+    ],
+    "id": 20,
+    "language": "zh-CN"
+  }
+]

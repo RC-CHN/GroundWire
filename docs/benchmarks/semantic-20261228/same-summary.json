@@ -1,0 +1,63 @@
+{
+  "cases": 52,
+  "topics": 28,
+  "gw": {
+    "points": 93,
+    "distribution": [
+      5,
+      13,
+      22,
+      12
+    ],
+    "answerable": 34,
+    "topic_mean": 1.8652210884353742
+  },
+  "ds": {
+    "points": 112,
+    "distribution": [
+      1,
+      8,
+      25,
+      18
+    ],
+    "answerable": 43,
+    "topic_mean": 2.2206632653061225
+  },
+  "paired": {
+    "win": 1,
+    "tie": 34,
+    "loss": 17
+  },
+  "points_ratio": 0.8303571428571429,
+  "topic_mean_ratio": 0.8399387325291978,
+  "run": {
+    "nonempty": 52,
+    "p50_ms": 5729.0,
+    "p95_ms": 11864,
+    "sources": {
+      "bing": {
+        "ok": 52
+      },
+      "baidu": {
+        "ok": 35,
+        "unavailable": 2,
+        "cooldown": 15
+      },
+      "startpage": {
+        "ok": 47,
+        "timeout": 1,
+        "unavailable": 1,
+        "cooldown": 3
+      },
+      "yahoo": {
+        "ok": 37,
+        "unavailable": 2,
+        "cooldown": 13
+      }
+    },
+    "filtered": 0,
+    "tabs_restored": true,
+    "opened": 240,
+    "closed": 240
+  }
+}

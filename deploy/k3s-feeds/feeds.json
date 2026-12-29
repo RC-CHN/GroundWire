@@ -1,0 +1,13 @@
+[
+  {
+    "name": "go-blog",
+    "kind": "atom",
+    "url": "https://go.dev/blog/feed.atom",
+    "path_prefix": "/blog/",
+    "interval": "15m",
+    "max_interval": "4h",
+    "refresh": "48h",
+    "delay": "1s",
+    "limit": 3
+  }
+]

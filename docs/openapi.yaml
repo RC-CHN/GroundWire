@@ -1,0 +1,370 @@
+openapi: 3.0.3
+info:
+  title: GroundWire
+  version: 0.1.0-dev
+  description: >-
+    供后端 Agent 调用。业务请求体最多 64 KiB，不接受 Origin 请求头。
+    默认仅在回环监听且未配置 GW_API_KEY 时允许匿名访问。
+    MCP 客户端可直接使用 /mcp 的 Streamable HTTP 接口。
+security:
+  - bearer: []
+paths:
+  /healthz:
+    get:
+      operationId: health
+      security: []
+      responses:
+        '200':
+          description: 服务在线
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, version]
+                properties:
+                  status: {type: string, enum: [ok]}
+                  version: {type: string}
+  /readyz:
+    get:
+      operationId: ready
+      security: []
+      responses:
+        '200':
+          description: 服务已就绪
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status: {type: string, enum: [ready]}
+        '503':
+          $ref: '#/components/responses/Failure'
+  /v1/search:
+    post:
+      operationId: search
+      summary: 搜索公开网页并返回证据
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SearchRequest'
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SearchResponse'
+        default:
+          $ref: '#/components/responses/Failure'
+  /v1/search/stream:
+    post:
+      operationId: searchStream
+      summary: 搜索并以 SSE 返回预览和最终证据
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SearchRequest'
+      responses:
+        '200':
+          description: >-
+            preview 携带 SearchPreview，可能有零到多条。final 携带完整 SearchResponse，
+            消费者应替换预览。流开始后的失败由 error 事件终止。
+          headers:
+            X-Accel-Buffering:
+              schema: {type: string, enum: ["no"]}
+          content:
+            text/event-stream:
+              schema: {type: string}
+        default:
+          $ref: '#/components/responses/Failure'
+  /v1/extract:
+    post:
+      operationId: extract
+      summary: 提取单页正文与链接
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PageRequest'
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Page'
+        default:
+          $ref: '#/components/responses/Failure'
+  /v1/map:
+    post:
+      operationId: map
+      summary: 列出同源链接
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PageRequest'
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Mapping'
+        default:
+          $ref: '#/components/responses/Failure'
+  /v1/crawl:
+    post:
+      operationId: crawl
+      summary: 按广度优先抓取同源网页
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CrawlRequest'
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CrawlResponse'
+        default:
+          $ref: '#/components/responses/Failure'
+components:
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+  responses:
+    Failure:
+      description: >-
+        400 参数错误，401 未授权，403 拒绝访问，429 繁忙，502 上游错误，
+        503 来源或数据库不可用，504 请求超时。
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error: {type: string}
+  schemas:
+    PublicURL:
+      type: string
+      format: uri
+      maxLength: 4096
+      description: 公网 HTTP 或 HTTPS URL，仅允许对应的标准端口，最长 4096 字节。
+      example: https://go.dev/doc/
+    SearchMode:
+      type: string
+      enum: [fast, balanced, deep]
+      default: balanced
+    SearchRequest:
+      type: object
+      additionalProperties: false
+      required: [query]
+      properties:
+        query: {type: string, minLength: 1, maxLength: 512, example: Kubernetes readiness probe}
+        language: {type: string, maxLength: 35, example: zh-CN, description: 单次搜索偏好语种，省略时使用全局 GW_LANGUAGE}
+        mode:
+          $ref: '#/components/schemas/SearchMode'
+        limit: {type: integer, minimum: 1, maximum: 10, default: 5}
+        search_languages:
+          type: array
+          items: {type: string, maxLength: 35}
+          maxItems: 3
+          uniqueItems: true
+          description: BCP 47 并行检索区域。省略时只使用偏好语言。
+        translations:
+          type: object
+          maxProperties: 3
+          additionalProperties: {type: string, minLength: 1, maxLength: 512}
+          description: 由调用方按检索区域提供的译文，未提供时使用原词
+        freshness: {type: string, example: 24h, description: 时间偏好，支持 1m 至 3650d}
+        after: {type: string, example: '2026-01-01', description: 发布起点，包含，支持日期或 RFC3339}
+        before: {type: string, example: '2026-02-01', description: 发布终点，不包含，支持日期或 RFC3339}
+        timezone: {type: string, example: Asia/Shanghai, default: UTC}
+    SearchPreview:
+      type: object
+      required: [language, elapsed_ms, results]
+      properties:
+        language: {type: string}
+        elapsed_ms: {type: integer}
+        results:
+          type: array
+          maxItems: 3
+          items:
+            $ref: '#/components/schemas/Result'
+    SearchResponse:
+      type: object
+      required: [query, language, mode, results, elapsed_ms]
+      properties:
+        query: {type: string}
+        language: {type: string, description: 实际使用的搜索偏好语种}
+        mode:
+          $ref: '#/components/schemas/SearchMode'
+        results:
+          type: array
+          maxItems: 10
+          items:
+            $ref: '#/components/schemas/Result'
+        warnings:
+          type: array
+          items: {type: string}
+        elapsed_ms: {type: integer, format: int64, minimum: 0}
+        timing:
+          type: object
+          description: 各阶段耗时与数量。查询向量计算与搜索源并行，计入 discovery_ms。未调用的阶段耗时为 0。
+          properties:
+            sources:
+              type: array
+              description: 每个外部来源第一次请求的结果，按配置顺序，计数在站点过滤与去重前。
+              items:
+                type: object
+                required: [name, status, ms, candidates]
+                properties:
+                  name: {type: string}
+                  language: {type: string}
+                  quality: {type: number, minimum: 0, maximum: 1}
+                  delay_ms: {type: integer, minimum: 0}
+                  status: {type: string, enum: [ok, empty, unavailable, cooldown, canceled, timeout]}
+                  via: {type: string, enum: [http, moltskin]}
+                  ms: {type: integer, minimum: 0}
+                  candidates: {type: integer, minimum: 0}
+            documents:
+              type: array
+              description: 按抓取前排序列出每个任务的完成时间和结果。省略网址和正文。
+              items:
+                type: object
+                required: [status, ms]
+                properties:
+                  route: {type: string, enum: [direct, proxy]}
+                  switched: {type: boolean, description: 本次请求至少切换过一次连接出口}
+                  rules_ms: {type: integer, minimum: 0}
+                  browser_ms: {type: integer, minimum: 0}
+                  status: {type: string, enum: [http, moltskin, snippet, blocked, robots, robots_unavailable, timeout, canceled, unusable, failed]}
+                  ms: {type: integer, minimum: 0, description: 从正文阶段开始算起的毫秒数，包含排队}
+            fetch_cut_short: {type: boolean, default: false, description: 已获得相关正文并主动取消了剩余抓取}
+            embed_overlap_ms: {type: integer, minimum: 0, description: 片段向量计算与正文抓取重叠的时间，已经同时计入这两个阶段}
+            refine_ms: {type: integer, minimum: 0, description: 可选补查耗时，已计入 discovery_ms}
+            discovery_ms: {type: integer, minimum: 0}
+            query_embed_ms: {type: integer, minimum: 0}
+            pre_rank_ms: {type: integer, minimum: 0}
+            fetch_ms: {type: integer, minimum: 0}
+            passage_embed_ms: {type: integer, minimum: 0}
+            rerank_ms: {type: integer, minimum: 0}
+            candidates: {type: integer, minimum: 0, description: 去重并限制站点后的候选数}
+            fetched: {type: integer, minimum: 0, description: 参与排序的正文数}
+    Result:
+      type: object
+      required: [url, title, evidence, kind, sources, score]
+      properties:
+        url:
+          $ref: '#/components/schemas/PublicURL'
+        title: {type: string}
+        evidence: {type: string, description: 不可信网页内容，仅用作引用}
+        kind: {type: string, enum: [snippet, http, moltskin]}
+        sources:
+          type: array
+          description: 候选来源，后缀 :moltskin 表示从浏览器页面读取
+          items: {type: string}
+        score: {type: number, description: 同一请求内的相关分，多样性可能改变最终顺序}
+        date_source: {type: string, enum: [page, snippet, text, index_or_feed]}
+        fetch_status: {type: string}
+        matched_languages:
+          type: array
+          items: {type: string}
+        also_at:
+          type: array
+          maxItems: 8
+          items:
+            $ref: '#/components/schemas/PublicURL'
+        published: {type: string}
+        modified: {type: string}
+        event_time: {type: string}
+        publisher: {type: string}
+        feed: {type: string}
+        citations:
+          type: array
+          maxItems: 8
+          items:
+            $ref: '#/components/schemas/PublicURL'
+        fetched_at: {type: string, format: date-time}
+    PageRequest:
+      type: object
+      additionalProperties: false
+      required: [url]
+      properties:
+        url:
+          $ref: '#/components/schemas/PublicURL'
+        render: {type: string, enum: [auto, http, browser], default: auto}
+    Links:
+      type: array
+      maxItems: 160
+      items:
+        $ref: '#/components/schemas/PublicURL'
+    Page:
+      type: object
+      required: [url, title, text, via, fetched_at]
+      properties:
+        url:
+          $ref: '#/components/schemas/PublicURL'
+        title: {type: string}
+        text: {type: string}
+        links:
+          $ref: '#/components/schemas/Links'
+        via: {type: string, enum: [http, moltskin]}
+        fetch_trace:
+          type: object
+          properties:
+            route: {type: string, enum: [direct, proxy]}
+            switched: {type: boolean}
+            rules_ms: {type: integer, minimum: 0}
+            browser_ms: {type: integer, minimum: 0}
+        published: {type: string}
+        modified: {type: string}
+        event_time: {type: string}
+        publisher: {type: string}
+        feed: {type: string}
+        citations:
+          type: array
+          maxItems: 8
+          items:
+            $ref: '#/components/schemas/PublicURL'
+        fetched_at: {type: string, format: date-time}
+        truncated: {type: boolean}
+    Mapping:
+      type: object
+      required: [url, links]
+      properties:
+        url:
+          $ref: '#/components/schemas/PublicURL'
+        links:
+          $ref: '#/components/schemas/Links'
+    CrawlRequest:
+      type: object
+      additionalProperties: false
+      required: [url]
+      properties:
+        url:
+          $ref: '#/components/schemas/PublicURL'
+        limit: {type: integer, minimum: 1, maximum: 12, default: 5}
+        depth: {type: integer, minimum: 1, maximum: 2, default: 1}
+    CrawlResponse:
+      type: object
+      required: [pages, skipped]
+      properties:
+        pages:
+          type: array
+          maxItems: 12
+          items:
+            $ref: '#/components/schemas/Page'
+        skipped: {type: integer, minimum: 0}

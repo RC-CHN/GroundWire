@@ -1,0 +1,58 @@
+{
+  "bing": {
+    "url":"https://www.bing.com/search", "param":"q",
+    "row":"li.b_algo", "link":"h2 a", "snippet":".b_caption p, p, .b_snippet"
+  },
+  "so360": {
+    "url":"https://www.so.com/s", "param":"q",
+    "row":"li.res-list", "link":"h3 a[data-mdurl], h2 a[data-mdurl], a.res-title[data-mdurl]", "dest":"data-mdurl", "snippet":".res-list-summary, .res-desc, .res-summary, .res-rich"
+  },
+  "google": {
+    "url":"https://www.google.com/search", "param":"q",
+    "row":"#search .tF2Cxc, #search .MjjYud, #rso .g", "link":".yuRUbf a, a.zReHs", "title":"h3", "snippet":".VwiC3b, .IsZvec, .aCOpRe"
+  },
+  "baidu": {
+    "url":"https://www.baidu.com/s", "param":"wd",
+    "row":"#content_left .c-container[mu], #content_left .result[mu]", "link":"h3 a", "rowDest":"mu", "snippet":".c-abstract, .c-line-clamp3, .c-line-clamp4, [class*=content-right], [class*=cos-line-clamp]"
+  },
+  "brave": {
+    "url":"https://search.brave.com/search", "param":"q",
+    "row":"#results .snippet[data-type=web], .snippet[data-pos]", "link":".result-content a.l1, a.heading-serpresult", "title":".search-snippet-title, .title", "snippet":".snippet-description, .generic-snippet, .content"
+  },
+  "yahoo": {
+    "url":"https://search.yahoo.com/search", "param":"p",
+    "row":".algo-sr", "link":".compTitle a", "title":"h3", "snippet":".compText"
+  },
+  "startpage": {
+    "url":"https://www.startpage.com/sp/search", "param":"query",
+    "row":".w-gl .result:not(.h), .w-gl__result", "link":"a.result-title, a.w-gl__result-title", "snippet":"p.description, .w-gl__description"
+  },
+  "privacywall": {
+    "url":"https://www.privacywall.org/search/secure/", "param":"q",
+    "row":"#pw-results-main .result-card", "link":"a.result-url-anchor", "title":".result_title", "snippet":".result-description"
+  },
+  "abcnyheter": {
+    "url":"https://startsiden.abcnyheter.no/sok/", "param":"q",
+    "row":"ul.results__list > li.result", "link":"a", "title":"h3", "snippet":"div"
+  },
+  "searchmysite": {
+    "url":"https://searchmysite.net/search/", "param":"q",
+    "row":".search-result", "link":"a.result-link", "title":".result-title-txt", "snippet":"p#result-hightlight, p#result-highlight"
+  },
+  "reloado": {
+    "url":"https://reloado.com/search", "param":"q",
+    "row":".result-item", "link":".result-title a", "snippet":".result-excerpt"
+  },
+  "naver": {
+    "url":"https://search.naver.com/search.naver", "param":"query",
+    "row":"[data-template-id=web-normal], .total_wrap, .sds-comps-vertical-layout.sds-comps-full-layout", "link":"a.link_tit, a.fds-anchor .sds-comps-text-type-headline1, a.fds-anchor .sds-comps-text-type-headline2", "snippet":".dsc_txt, .sds-comps-text-type-body1"
+  },
+  "duckduckgo": {
+    "url":"https://html.duckduckgo.com/html/", "param":"q", "optIn":true,
+    "row":".result:not(.result--ad)", "link":"a.result__a", "snippet":".result__snippet"
+  },
+  "sogou": {
+    "url":"https://www.sogou.com/web", "param":"query", "optIn":true,
+    "row":".vrwrap, .rb", "link":"h3 a", "snippet":"[class*=__summary], .str-text-info"
+  }
+}

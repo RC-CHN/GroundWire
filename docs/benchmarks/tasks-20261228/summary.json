@@ -1,0 +1,566 @@
+{
+  "G": {
+    "scores": [
+      {
+        "id": 1,
+        "ms": 30546,
+        "quality": 67,
+        "speed": 6.0,
+        "total": 73.0
+      },
+      {
+        "id": 2,
+        "ms": 14057,
+        "quality": 20,
+        "speed": 8.0,
+        "total": 28.0
+      },
+      {
+        "id": 3,
+        "ms": 17568,
+        "quality": 54,
+        "speed": 6.0,
+        "total": 60.0
+      },
+      {
+        "id": 4,
+        "ms": 17481,
+        "quality": 40,
+        "speed": 6.0,
+        "total": 46.0
+      },
+      {
+        "id": 5,
+        "ms": 11952,
+        "quality": 43,
+        "speed": 8.0,
+        "total": 51.0
+      },
+      {
+        "id": 6,
+        "ms": 13486,
+        "quality": 60,
+        "speed": 8.0,
+        "total": 68.0
+      },
+      {
+        "id": 7,
+        "ms": 19204,
+        "quality": 22,
+        "speed": 6.0,
+        "total": 28.0
+      },
+      {
+        "id": 8,
+        "ms": 12167,
+        "quality": 36,
+        "speed": 8.0,
+        "total": 44.0
+      },
+      {
+        "id": 9,
+        "ms": 33137,
+        "quality": 18,
+        "speed": 4.0,
+        "total": 22.0
+      },
+      {
+        "id": 10,
+        "ms": 13611,
+        "quality": 36,
+        "speed": 8.0,
+        "total": 44.0
+      }
+    ],
+    "quality": 396,
+    "total": 464.0,
+    "calls": 40,
+    "status": {
+      "200": 40
+    },
+    "empty": [],
+    "results": 200,
+    "median_chars": 190.0,
+    "kinds": {
+      "http": 80,
+      "snippet": 115,
+      "moltskin": 5
+    },
+    "sum_ms": 183209,
+    "p50_ms": 3543.5,
+    "p95_ms": 9751,
+    "sources": {
+      "baidu": {
+        "ok": 29,
+        "canceled": 3,
+        "unavailable": 1,
+        "cooldown": 7
+      },
+      "bing": {
+        "ok": 40
+      },
+      "startpage": {
+        "canceled": 1,
+        "ok": 32,
+        "unavailable": 1,
+        "cooldown": 6
+      },
+      "yahoo": {
+        "ok": 24,
+        "canceled": 8,
+        "unavailable": 1,
+        "cooldown": 7
+      }
+    },
+    "bing_only": 7,
+    "startpage_or_yahoo": 33,
+    "results_startpage_or_yahoo": 157,
+    "warnings": {
+      "startpage_unavailable": 8,
+      "partial_extraction": 39,
+      "yahoo_unavailable": 16,
+      "baidu_unavailable": 11,
+      "low_term_overlap": 3
+    },
+    "documents": {
+      "http": 117,
+      "canceled": 60,
+      "robots_unavailable": 19,
+      "timeout": 30,
+      "robots": 31,
+      "failed": 13,
+      "snippet": 2,
+      "moltskin": 8
+    },
+    "p50_stages_ms": {
+      "discovery_ms": 1314.5,
+      "embed_overlap_ms": 262.5,
+      "fetch_ms": 1577.0,
+      "passage_embed_ms": 471.0,
+      "pre_rank_ms": 198.0,
+      "query_embed_ms": 36.5,
+      "refine_ms": 0.0,
+      "rerank_ms": 116.0
+    }
+  },
+  "DS": {
+    "scores": [
+      {
+        "id": 1,
+        "ms": 1456,
+        "quality": 79,
+        "speed": 10.0,
+        "total": 89.0
+      },
+      {
+        "id": 2,
+        "ms": 1424,
+        "quality": 74,
+        "speed": 10.0,
+        "total": 84.0
+      },
+      {
+        "id": 3,
+        "ms": 1493,
+        "quality": 85,
+        "speed": 10.0,
+        "total": 95.0
+      },
+      {
+        "id": 4,
+        "ms": 1848,
+        "quality": 72,
+        "speed": 10.0,
+        "total": 82.0
+      },
+      {
+        "id": 5,
+        "ms": 1379,
+        "quality": 43,
+        "speed": 10.0,
+        "total": 53.0
+      },
+      {
+        "id": 6,
+        "ms": 1537,
+        "quality": 72,
+        "speed": 10.0,
+        "total": 82.0
+      },
+      {
+        "id": 7,
+        "ms": 1627,
+        "quality": 16,
+        "speed": 10.0,
+        "total": 26.0
+      },
+      {
+        "id": 8,
+        "ms": 1397,
+        "quality": 65,
+        "speed": 10.0,
+        "total": 75.0
+      },
+      {
+        "id": 9,
+        "ms": 1259,
+        "quality": 65,
+        "speed": 5.0,
+        "total": 70.0
+      },
+      {
+        "id": 10,
+        "ms": 1637,
+        "quality": 61,
+        "speed": 10.0,
+        "total": 71.0
+      }
+    ],
+    "quality": 632,
+    "total": 727.0,
+    "calls": 40,
+    "status": {
+      "200": 40
+    },
+    "empty": [
+      "9a",
+      "9b"
+    ],
+    "results": 190,
+    "median_chars": 1224.5,
+    "kinds": {
+      "summary": 190
+    },
+    "sum_ms": 15057,
+    "p50_ms": 365.5,
+    "p95_ms": 447
+  },
+  "F": {
+    "scores": [
+      {
+        "id": 1,
+        "ms": 8917,
+        "quality": 56,
+        "speed": 8.0,
+        "total": 64.0
+      },
+      {
+        "id": 2,
+        "ms": 7826,
+        "quality": 20,
+        "speed": 10.0,
+        "total": 30.0
+      },
+      {
+        "id": 3,
+        "ms": 8895,
+        "quality": 47,
+        "speed": 6.0,
+        "total": 53.0
+      },
+      {
+        "id": 4,
+        "ms": 8884,
+        "quality": 0,
+        "speed": 4.0,
+        "total": 4.0
+      },
+      {
+        "id": 5,
+        "ms": 8898,
+        "quality": 0,
+        "speed": 8.0,
+        "total": 8.0
+      },
+      {
+        "id": 6,
+        "ms": 8911,
+        "quality": 16,
+        "speed": 2.0,
+        "total": 18.0
+      },
+      {
+        "id": 7,
+        "ms": 8905,
+        "quality": 0,
+        "speed": 4.0,
+        "total": 4.0
+      },
+      {
+        "id": 8,
+        "ms": 8900,
+        "quality": 0,
+        "speed": 8.0,
+        "total": 8.0
+      },
+      {
+        "id": 9,
+        "ms": 8914,
+        "quality": 0,
+        "speed": 8.0,
+        "total": 8.0
+      },
+      {
+        "id": 10,
+        "ms": 8906,
+        "quality": 27,
+        "speed": 8.0,
+        "total": 35.0
+      }
+    ],
+    "quality": 166,
+    "total": 232.0,
+    "calls": 40,
+    "status": {
+      "200": 40
+    },
+    "empty": [
+      "3c",
+      "4c",
+      "4d",
+      "6b",
+      "6c",
+      "6d",
+      "7b",
+      "7c"
+    ],
+    "results": 142,
+    "median_chars": 85.0,
+    "kinds": {
+      "snippet": 142
+    },
+    "sum_ms": 87956,
+    "p50_ms": 2226.0,
+    "p95_ms": 2231,
+    "sources": {
+      "baidu": {
+        "ok": 35,
+        "timeout": 5
+      },
+      "bing": {
+        "ok": 40
+      },
+      "startpage": {
+        "timeout": 29,
+        "ok": 5,
+        "cooldown": 6
+      },
+      "yahoo": {
+        "timeout": 39,
+        "ok": 1
+      }
+    },
+    "bing_only": 5,
+    "startpage_or_yahoo": 5,
+    "results_startpage_or_yahoo": 24,
+    "warnings": {
+      "startpage_unavailable": 35,
+      "yahoo_unavailable": 39,
+      "partial_query_match": 16,
+      "baidu_unavailable": 5
+    },
+    "documents": {},
+    "p50_stages_ms": {
+      "discovery_ms": 2218.0,
+      "embed_overlap_ms": 0.0,
+      "fetch_ms": 0.0,
+      "passage_embed_ms": 0.0,
+      "pre_rank_ms": 0.0,
+      "query_embed_ms": 0.0,
+      "refine_ms": 0.0,
+      "rerank_ms": 0.0
+    }
+  },
+  "R": {
+    "scores": [
+      {
+        "id": 1,
+        "ms": 30330,
+        "quality": 22,
+        "speed": 6.0,
+        "total": 28.0
+      },
+      {
+        "id": 2,
+        "ms": 4986,
+        "quality": 0,
+        "speed": 10.0,
+        "total": 10.0
+      },
+      {
+        "id": 3,
+        "ms": 13623,
+        "quality": 16,
+        "speed": 6.0,
+        "total": 22.0
+      },
+      {
+        "id": 4,
+        "ms": 16712,
+        "quality": 0,
+        "speed": 4.5,
+        "total": 4.5
+      },
+      {
+        "id": 5,
+        "ms": 15812,
+        "quality": 0,
+        "speed": 8.0,
+        "total": 8.0
+      },
+      {
+        "id": 6,
+        "ms": 18566,
+        "quality": 16,
+        "speed": 3.0,
+        "total": 19.0
+      },
+      {
+        "id": 7,
+        "ms": 23563,
+        "quality": 18,
+        "speed": 4.5,
+        "total": 22.5
+      },
+      {
+        "id": 8,
+        "ms": 11047,
+        "quality": 18,
+        "speed": 8.0,
+        "total": 26.0
+      },
+      {
+        "id": 9,
+        "ms": 28859,
+        "quality": 0,
+        "speed": 6.0,
+        "total": 6.0
+      },
+      {
+        "id": 10,
+        "ms": 35554,
+        "quality": 36,
+        "speed": 4.0,
+        "total": 40.0
+      }
+    ],
+    "quality": 126,
+    "total": 186.0,
+    "calls": 40,
+    "status": {
+      "200": 40
+    },
+    "empty": [
+      "7b",
+      "6b",
+      "6c",
+      "4c",
+      "3c"
+    ],
+    "results": 140,
+    "median_chars": 541.0,
+    "kinds": {
+      "snippet": 57,
+      "http": 75,
+      "moltskin": 8
+    },
+    "sum_ms": 199052,
+    "p50_ms": 3746.0,
+    "p95_ms": 12857,
+    "sources": {
+      "baidu": {
+        "ok": 9,
+        "unavailable": 3,
+        "cooldown": 28
+      },
+      "bing": {
+        "ok": 40
+      },
+      "startpage": {
+        "timeout": 1,
+        "ok": 3,
+        "unavailable": 4,
+        "cooldown": 32
+      },
+      "yahoo": {
+        "unavailable": 4,
+        "cooldown": 36
+      }
+    },
+    "bing_only": 29,
+    "startpage_or_yahoo": 3,
+    "results_startpage_or_yahoo": 13,
+    "warnings": {
+      "startpage_unavailable": 37,
+      "yahoo_unavailable": 40,
+      "partial_extraction": 35,
+      "baidu_unavailable": 31,
+      "low_term_overlap": 21,
+      "partial_query_match": 15
+    },
+    "documents": {
+      "timeout": 26,
+      "robots": 73,
+      "canceled": 6,
+      "http": 112,
+      "robots_unavailable": 10,
+      "failed": 9,
+      "moltskin": 16
+    },
+    "p50_stages_ms": {
+      "discovery_ms": 486.0,
+      "embed_overlap_ms": 155.0,
+      "fetch_ms": 1341.0,
+      "passage_embed_ms": 464.0,
+      "pre_rank_ms": 97.0,
+      "query_embed_ms": 38.0,
+      "refine_ms": 0.0,
+      "rerank_ms": 115.0
+    }
+  },
+  "paired_source_change": {
+    "query_ids": [
+      "1b",
+      "1c",
+      "1d",
+      "2a",
+      "2b",
+      "2c",
+      "2d",
+      "3a",
+      "3b",
+      "3c",
+      "3d",
+      "4a",
+      "4b",
+      "4c",
+      "4d",
+      "5a",
+      "5b",
+      "5c",
+      "5d",
+      "6a",
+      "6b",
+      "6c",
+      "6d",
+      "7a",
+      "7b",
+      "7c",
+      "7d",
+      "8a",
+      "8b",
+      "8c",
+      "9a"
+    ],
+    "G": {
+      "results": 155,
+      "bodies": 58,
+      "low_match_calls": 1
+    },
+    "R": {
+      "results": 100,
+      "bodies": 64,
+      "low_match_calls": 23
+    }
+  }
+}

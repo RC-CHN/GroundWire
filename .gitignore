@@ -1,0 +1,10 @@
+/references/
+/bin/
+/.env
+/.env.*
+!/.env.example
+/coverage.*
+*.test
+__pycache__/
+*.py[cod]
+.ruff_cache/

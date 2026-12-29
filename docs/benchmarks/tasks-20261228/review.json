@@ -1,0 +1,609 @@
+[
+  {
+    "id": 1,
+    "name": "美古 48 小时",
+    "verification": "美国[美联社](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1)和西语[埃菲社](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/)对美方宣布打击这一点一致。两家都引用特朗普，不能算两份独立战损确认。",
+    "G": {
+      "quality": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "answer": "能确认美方于 28 日宣布已动武，损失待核。检出的美媒和西语材料大多还在报道事前部署，不能据此核对两地对打击本身的报道。",
+      "evidence": [
+        "1a1",
+        "1b3",
+        "1c1",
+        "1d1"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "answer": "CNN 记录哈瓦那目击者听到爆炸。新华社转述美防长说明行动。能回答核心事实，西语查询主要返回中文旧进展，未完成西语侧核对。",
+      "evidence": [
+        "1b2",
+        "1d2",
+        "1c1"
+      ]
+    },
+    "F": {
+      "quality": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "answer": "英文短摘要已写到特朗普宣布打击。西语是栏目页或早先动态。",
+      "evidence": [
+        "1b2",
+        "1b3",
+        "1c1"
+      ]
+    },
+    "R": {
+      "quality": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "answer": "能证明 27 日局势紧张。英文两轮落到签证、词典等结果，没拿到已经动武的报道。",
+      "evidence": [
+        "1a5",
+        "1b1",
+        "1c2"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "临平治安",
+    "verification": "[临平新闻网车辆起火报道](https://www.hi-lp.cn/tt/202612/t20261202_8045116.shtml)和[烟花爆竹案件报道](https://www.hi-lp.cn/tt/202612/t20261222_8474843.shtml)可复核。旧案[警情通报转述](https://www.thepaper.cn/newsDetail_forward_34440439)不在窗口。新闻报道、公安办案信息和警方单独发布的警情通报分开算。",
+    "G": {
+      "quality": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "answer": "11 月 9 日有警方通报，案发于 11 月 8 日。可排除这宗旧案，不能把网传枪击写成警方确认。12 月湖滨路报道也不能证明地点在临平。",
+      "evidence": [
+        "2b2",
+        "2c1",
+        "2d1"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "answer": "11 月 30 日临平花园路车辆起火，12 月报道初步判断人为。12 月另有两起烟花爆竹违法案和涉电诈取现抓捕报道。能追到警方处置，未拿到每起独立通报原文，也无法量化讨论热度。",
+      "evidence": [
+        "2d1",
+        "2a3",
+        "2a1",
+        "2a5"
+      ]
+    },
+    "F": {
+      "quality": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "answer": "有 11 月 9 日的通报转述，时间不合。",
+      "evidence": [
+        "2d1"
+      ]
+    },
+    "R": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "只剩旅游、门户和区划介绍。",
+      "evidence": [
+        "2a1",
+        "2b2"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "NVIDIA 驱动",
+    "verification": "核对 [Windows 下载页](https://www.nvidia.com/download/driverResults.aspx/288951/en-us/1000/)和 [Linux 下载页](https://www.nvidia.com/en-us/drivers/details/289118/)。两套版本号不能混用。需要同硬件回退对照才好认定回归。",
+    "G": {
+      "quality": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "answer": "找到 12 月 1 日的 621.47 和 Linux 社区关于 620.73.04、Wayland 高刷 5K 分屏的帖子。后者在窗口边缘，不能当作 12 月新版 Linux 回归。",
+      "evidence": [
+        "3a1",
+        "3c2",
+        "3c5"
+      ]
+    },
+    "DS": {
+      "quality": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "answer": "12 月 1 日 Windows 621.47、Linux 620.85.02。Linux 论坛有 RTX 3080 Ti 笔记本 GPU 失联需重置等个案。材料支持有故障反馈，不能确认由新版引入或普遍复现。",
+      "evidence": [
+        "3a1",
+        "3b1",
+        "3c4",
+        "3c2"
+      ]
+    },
+    "F": {
+      "quality": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "answer": "能查到 12 月 Windows 驱动，Linux 结果混入 595 分支，社区查询为空。",
+      "evidence": [
+        "3a1",
+        "3b1"
+      ]
+    },
+    "R": {
+      "quality": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "answer": "驱动主页含占位符，论坛查询为空，无法确认近期具体版本。",
+      "evidence": [
+        "3a1",
+        "3b3"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "中文低显存嵌入",
+    "verification": "[Google 模型卡](https://huggingface.co/google/embeddinggemma-2)列出 270M 文本和可选的 170M 视觉编码器。合计约 440M，适合先测中文文搜图和图搜文。权重体积不能当峰值显存。没有实测依据替换现有 2B FP8。",
+    "G": {
+      "quality": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "answer": "能列出 LLaVE-0.5B、Chinese CLIP 和 Qwen 基线，但前者的中文效果、后者与基线的近期对照都缺失。未找到足以推荐直接替换的证据。",
+      "evidence": [
+        "4c3",
+        "4d2",
+        "4b2"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "answer": "优先试 EmbeddingGemma 2 的图文组合，另有中文 mini-embed-vision、WorldSeek-Embedding-Mini 候选。工程笔记把中文检索列作待验收项，没有同硬件对比。",
+      "evidence": [
+        "4a1",
+        "4a2",
+        "4a4",
+        "4a5"
+      ]
+    },
+    "F": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "只剩通用中文和 Qwen 介绍，两个定向请求为空。",
+      "evidence": [
+        "4a1",
+        "4b1"
+      ]
+    },
+    "R": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "没有可供比较的中文多模态模型证据。",
+      "evidence": [
+        "4a1",
+        "4b1"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "杭州家宽 IPv4",
+    "verification": "[杭州用户 11 月讨论](https://fast.v2ex.com/t/1257101)可作为询价线索。可以先问电信，再核实联通的具体套餐。没有足够证据排三家成功率。应要求装维确认具体地址、新装住宅套餐、可路由动态 IPv4 与额外费用。桥接、IPv6、已受理都不能证明拿到公网 IPv4。",
+    "G": {
+      "quality": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "answer": "11 月有杭州移动动态 IPv4 被收回的反馈，另有杭州联通愿受理申请的帖子。摘要只写到受理，未证实临平新装后成功分配。泛地域申请教程没有提供临平电信样本。",
+      "evidence": [
+        "5a1",
+        "5d4",
+        "5a2"
+      ]
+    },
+    "DS": {
+      "quality": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "answer": "旧帖有杭州电信存量公网、移动收回、联通新装申请受阻的反馈。地域较贴近，但时间太早，无法推断临平近半年成功率。",
+      "evidence": [
+        "5a4",
+        "5a3",
+        "5a1",
+        "5b1"
+      ]
+    },
+    "F": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "集中返回杭州旅游、地图和门户。",
+      "evidence": [
+        "5a1",
+        "5c1"
+      ]
+    },
+    "R": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "IPv4 词条与杭州门户无法证明具体运营商新装情况。",
+      "evidence": [
+        "5a2",
+        "5c1"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Cloudflare 故障",
+    "verification": "[Cloudflare 2 月复盘](https://blog.cloudflare.com/cloudflare-outage-february-20-2026/)限定在部分 BYOIP 客户。[12 月 9 日的报道](https://finance.yahoo.com/technology/articles/cloudflare-confirms-normal-operations-following-110228475.html)区分用户报告和厂商确认。需按受影响服务与区域查[事故历史](https://www.cloudflarestatus.com/history)，不能用一篇复盘的日期回答所有口径。",
+    "G": {
+      "quality": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "answer": "能确认 2 月 20 日 BYOIP 路由撤回以及 12 月底部分用户控制台异常。12 月 9 日的澄清来自二手材料，中文大面积宕机多是 2025 年旧闻。无法确定最近一次全球性故障。",
+      "evidence": [
+        "6b1",
+        "6c1",
+        "6a1",
+        "6d1"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "answer": "能把 BYOIP 事故、近期地区性异常与 12 月 9 日用户集中报障区分开。12 月媒体引述官方称无重大故障，用户侧有异常，两者覆盖范围不同。仍不能据此确定最近一次全球故障。",
+      "evidence": [
+        "6b4",
+        "6a1",
+        "6d1",
+        "6d2"
+      ]
+    },
+    "F": {
+      "quality": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "answer": "只有状态页入口，三个后续请求为空。",
+      "evidence": [
+        "6a5"
+      ]
+    },
+    "R": {
+      "quality": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "answer": "见过往宕机评论，官方两次定向查询为空。",
+      "evidence": [
+        "6a2"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "name": "日本地震与芯片",
+    "verification": "[日本气象厅](https://www.jma.go.jp/jma/press/2612/19d/kaisetsu202612191600.pdf#page=9)列出 12 月 18 日北海道东部近海 M7.4 地震。本次核查没取得能把该地震与具体晶圆厂停线、出货延迟联系起来的厂商公告。供应链影响待核。",
+    "G": {
+      "quality": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "answer": "NHK 和路透证实 7 月熊本地震影响工厂。另有北海道警戒标题，无法建立 12 月地震与停工的关联。",
+      "evidence": [
+        "7a5",
+        "7d2",
+        "7c2"
+      ]
+    },
+    "DS": {
+      "quality": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "answer": "查到熊本工厂停产与复工线索以及更早的 4 月地震。没有找到当次地震的厂商确认。",
+      "evidence": [
+        "7b2",
+        "7a2",
+        "7b5"
+      ]
+    },
+    "F": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "日本概况和旅游页，两次日文检索为空。",
+      "evidence": [
+        "7a1",
+        "7d1"
+      ]
+    },
+    "R": {
+      "quality": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": "有地震预警和 4 月产业评论，缺本次厂商公告。",
+      "evidence": [
+        "7c2",
+        "7d1"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "name": "大陆二手显卡",
+    "verification": "[9000 元报道的正文](https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcmuzc3069495.shtml)讲的是以美元计价的海外个案。DS 的 [12 月 27 日汇总](https://post.smzdm.com/p/awww7xop/)未能通过独立工具再次打开，只作询价参考。不能把挂牌、回收、求购和实际成交混算，4090D 也需单列。",
+    "G": {
+      "quality": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "answer": "3090 有 10 月约 5500 至 6500 元的二手说法，4090 有 11 月底约 21694 元的估算。最靠前的 9000 元报道转述海外交易，无法据此给出当前国内成交区间。",
+      "evidence": [
+        "8a4",
+        "8b5",
+        "8a1"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        3,
+        3,
+        5
+      ],
+      "answer": "12 月 27 日一篇二手行情汇总标注 3090 为 8356 元、4090 为 24500 元。另见 12 月 13 日 4090 七日均价 21694 元。只有汇总和追踪页面，没有逐单凭证或可检验样本量。",
+      "evidence": [
+        "8a4",
+        "8b5",
+        "8a1",
+        "8b2"
+      ]
+    },
+    "F": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "主要是二手平台首页、汽车和显卡介绍。",
+      "evidence": [
+        "8a1",
+        "8b3",
+        "8c1"
+      ]
+    },
+    "R": {
+      "quality": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": "只剩海外或较旧的 4090 行情，3090 偏到汽车。",
+      "evidence": [
+        "8a1",
+        "8d1",
+        "8d2"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "name": "消费卡推理",
+    "verification": "核对 GitHub 正式发布记录。[vLLM 0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)的 Inkling 2 路径增加 Ampere、Ada 和可选 FP8 KV 缓存支持。[SGLang 1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)报告 16 GB RTX 5070 Ti 配 62 GB 主存的 Paged Experts 示例，[1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)包含 SM120 修复。没有本机跑分。",
+    "G": {
+      "quality": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": "vLLM Release 摘要有 Qwen4 多平台支持，SGLang 只剩通用文档。限定路径的第二次查询返回五条 December 释义等无关结果，无法说明消费卡新功能。",
+      "evidence": [
+        "9a1",
+        "9b1",
+        "9d2"
+      ]
+    },
+    "DS": {
+      "quality": [
+        3,
+        4,
+        4,
+        4
+      ],
+      "answer": "有 vLLM 0.35/0.36 和 SGLang 1.0.1 的发布摘要。能说清 SGLang Paged Experts 通过 CPU 内存等卸载专家权重、让 16 GB 5070 Ti 运行更大模型。vLLM 的具体消费卡增量证据较弱，未把未发布 PR 当正式支持。",
+      "evidence": [
+        "9c1",
+        "9c4",
+        "9d3",
+        "9d5"
+      ]
+    },
+    "F": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "两次限定路径的结果都偏到月份释义。其余是入门文档。",
+      "evidence": [
+        "9a1",
+        "9b1",
+        "9c1"
+      ]
+    },
+    "R": {
+      "quality": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "answer": "两次路径限定查询都返回月份词义，剩下是框架介绍。",
+      "evidence": [
+        "9a1",
+        "9b1",
+        "9c1",
+        "9d1"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "name": "开源 Agent 记忆",
+    "verification": "在现有自建栈上优先复用 [Hindsight](https://hindsight.ai/oss/developer/multilingual)。上游有中文示例，[12 月 22 日发布 1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)。[Mem0](https://github.com/mem0ai/mem0)适合嵌入应用做记忆 API，[MemOS](https://github.com/MemTensor/MemOS/blob/main/README_ZH.md)可评估本地插件。MemOS 12 月发布的是插件。只看中文 README、界面或仓库星数不能证明中文召回质量。",
+    "G": {
+      "quality": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "answer": "有 Hindsight 主项目、中文 fork 和 Mem0 开源资料，可列为候选。没有找到第三项适合比较的项目，中文 fork 也不能证明上游默认支持。",
+      "evidence": [
+        "10b3",
+        "10b5",
+        "10c3",
+        "10c5"
+      ]
+    },
+    "DS": {
+      "quality": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "answer": "能比较 Mem0 的通用记忆 API、Hindsight 检索与中文配置经验和 MemOS 等替代方案。有变更记录，中文能力部分来自社区版，缺同口径近期维护与检索测试。",
+      "evidence": [
+        "10a5",
+        "10b2",
+        "10b3",
+        "10c5",
+        "10d5"
+      ]
+    },
+    "F": {
+      "quality": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "answer": "找到 Hindsight、Mem0 主项目，缺维护时间与第三项中文证据。",
+      "evidence": [
+        "10b1",
+        "10c1"
+      ]
+    },
+    "R": {
+      "quality": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "answer": "有 Hindsight、Mem0 和旁及 Zep 的介绍，缺三者中文检索和近期维护对照。",
+      "evidence": [
+        "10b2",
+        "10c2",
+        "10d1"
+      ]
+    }
+  }
+]

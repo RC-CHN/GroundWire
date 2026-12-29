@@ -1,0 +1,436 @@
+{
+  "ds_mrr_at_5": 0.6071,
+  "ds_top1": 26,
+  "early": {
+    "bodies": 23,
+    "body_passages": 34,
+    "closed": 237,
+    "comparable": 52,
+    "ds_mean_passages_on_positive": 2.682926829268293,
+    "ds_positive": 41,
+    "gw_mean_passages_on_positive": 2.4390243902439024,
+    "gw_only": [
+      3,
+      6,
+      18,
+      20,
+      28
+    ],
+    "hits": 36,
+    "jointly_positive": 31,
+    "jointly_positive_bodies": 20,
+    "measured": 52,
+    "missed_positive": [
+      10,
+      12,
+      31,
+      32,
+      42,
+      44,
+      49,
+      50,
+      51,
+      52
+    ],
+    "no_reference": [],
+    "opened": 237,
+    "passages": 106,
+    "passes_80_percent": false,
+    "performance": {
+      "documents": {
+        "blocked": 1,
+        "canceled": 59,
+        "failed": 69,
+        "http": 70,
+        "moltskin": 50,
+        "robots": 65,
+        "snippet": 2,
+        "timeout": 40
+      },
+      "early_finishes": 26,
+      "first_match": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        3,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        4,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mrr_at_5": 0.5609,
+      "p50_ms": 5663.0,
+      "p95_ms": 11290,
+      "phase_medians": {
+        "candidates": 27.0,
+        "discovery_ms": 1093.5,
+        "embed_overlap_ms": 239.5,
+        "fetch_ms": 2897.5,
+        "fetched": 2.0,
+        "passage_embed_ms": 407.5,
+        "pre_rank_ms": 145.0,
+        "query_embed_ms": 38.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 87.0
+      },
+      "successful": 52,
+      "top1": 24
+    },
+    "relative_coverage": 0.7560975609756098,
+    "sources": {
+      "baidu": {
+        "exclusive_hit_cases": 1,
+        "hit_cases": 2,
+        "ok_candidates": 252,
+        "ok_p50_ms": 631.5,
+        "statuses": {
+          "canceled": 2,
+          "cooldown": 17,
+          "ok": 30,
+          "unavailable": 3
+        }
+      },
+      "bing": {
+        "exclusive_hit_cases": 0,
+        "hit_cases": 0,
+        "ok_candidates": 450,
+        "ok_p50_ms": 245.0,
+        "statuses": {
+          "cooldown": 5,
+          "ok": 46,
+          "unavailable": 1
+        }
+      },
+      "startpage": {
+        "exclusive_hit_cases": 15,
+        "hit_cases": 32,
+        "ok_candidates": 409,
+        "ok_p50_ms": 856.5,
+        "statuses": {
+          "cooldown": 6,
+          "ok": 44,
+          "unavailable": 2
+        }
+      },
+      "yahoo": {
+        "exclusive_hit_cases": 3,
+        "hit_cases": 20,
+        "ok_candidates": 272,
+        "ok_p50_ms": 1080,
+        "statuses": {
+          "canceled": 3,
+          "cooldown": 8,
+          "ok": 39,
+          "unavailable": 2
+        }
+      }
+    },
+    "topic_macro_coverage": 0.7712,
+    "warnings": {
+      "baidu_unavailable": 22,
+      "bing_unavailable": 6,
+      "low_term_overlap": 3,
+      "partial_extraction": 51,
+      "startpage_unavailable": 8,
+      "yahoo_unavailable": 13
+    }
+  },
+  "full": {
+    "bodies": 25,
+    "body_passages": 43,
+    "closed": 241,
+    "comparable": 52,
+    "ds_mean_passages_on_positive": 2.682926829268293,
+    "ds_positive": 41,
+    "gw_mean_passages_on_positive": 2.4146341463414633,
+    "gw_only": [
+      34
+    ],
+    "hits": 35,
+    "jointly_positive": 34,
+    "jointly_positive_bodies": 24,
+    "measured": 52,
+    "missed_positive": [
+      12,
+      31,
+      42,
+      44,
+      49,
+      50,
+      51
+    ],
+    "no_reference": [],
+    "opened": 241,
+    "passages": 100,
+    "passes_80_percent": true,
+    "performance": {
+      "documents": {
+        "blocked": 3,
+        "failed": 61,
+        "http": 91,
+        "moltskin": 48,
+        "robots": 83,
+        "snippet": 11,
+        "timeout": 58,
+        "unusable": 1
+      },
+      "early_finishes": 0,
+      "first_match": [
+        1,
+        1,
+        0,
+        5,
+        1,
+        0,
+        1,
+        3,
+        1,
+        5,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        4,
+        2,
+        0,
+        2,
+        1,
+        5,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        5,
+        3,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        5
+      ],
+      "mrr_at_5": 0.4984,
+      "p50_ms": 5816.0,
+      "p95_ms": 10152,
+      "phase_medians": {
+        "candidates": 25.0,
+        "discovery_ms": 1084.5,
+        "embed_overlap_ms": 280.0,
+        "fetch_ms": 4500.0,
+        "fetched": 2.0,
+        "passage_embed_ms": 520.0,
+        "pre_rank_ms": 147.0,
+        "query_embed_ms": 38.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 97.0
+      },
+      "successful": 52,
+      "top1": 21
+    },
+    "relative_coverage": 0.8292682926829268,
+    "sources": {
+      "baidu": {
+        "exclusive_hit_cases": 1,
+        "hit_cases": 2,
+        "ok_candidates": 277,
+        "ok_p50_ms": 842,
+        "statuses": {
+          "canceled": 1,
+          "cooldown": 16,
+          "ok": 33,
+          "unavailable": 2
+        }
+      },
+      "bing": {
+        "exclusive_hit_cases": 0,
+        "hit_cases": 0,
+        "ok_candidates": 373,
+        "ok_p50_ms": 245.0,
+        "statuses": {
+          "cooldown": 12,
+          "ok": 38,
+          "unavailable": 2
+        }
+      },
+      "startpage": {
+        "exclusive_hit_cases": 10,
+        "hit_cases": 24,
+        "ok_candidates": 310,
+        "ok_p50_ms": 836.0,
+        "statuses": {
+          "cooldown": 15,
+          "ok": 34,
+          "unavailable": 3
+        }
+      },
+      "yahoo": {
+        "exclusive_hit_cases": 9,
+        "hit_cases": 24,
+        "ok_candidates": 360,
+        "ok_p50_ms": 868.5,
+        "statuses": {
+          "ok": 52
+        }
+      }
+    },
+    "topic_macro_coverage": 0.8481,
+    "warnings": {
+      "baidu_unavailable": 19,
+      "bing_unavailable": 14,
+      "low_term_overlap": 3,
+      "partial_extraction": 51,
+      "startpage_unavailable": 18
+    }
+  },
+  "paired": {
+    "body": {
+      "early_only": [
+        3,
+        4,
+        20,
+        27,
+        28,
+        43
+      ],
+      "full_only": [
+        5,
+        7,
+        10,
+        19,
+        34,
+        35,
+        46,
+        52
+      ],
+      "neither": [
+        6,
+        12,
+        13,
+        18,
+        22,
+        23,
+        24,
+        25,
+        30,
+        31,
+        32,
+        33,
+        36,
+        39,
+        40,
+        42,
+        44,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    "both_successful": 52,
+    "faster": 30,
+    "hit": {
+      "early_only": [
+        3,
+        6,
+        18,
+        20,
+        28
+      ],
+      "full_only": [
+        10,
+        32,
+        34,
+        52
+      ],
+      "neither": [
+        12,
+        13,
+        24,
+        31,
+        33,
+        36,
+        40,
+        42,
+        44,
+        49,
+        50,
+        51
+      ]
+    },
+    "same_available_saved_p50_ms": 462.0,
+    "same_available_successful": 24,
+    "saved_p50_ms": 100.0,
+    "stopped_body_losses": [
+      19,
+      34,
+      35
+    ],
+    "stopped_saved_p50_ms": 1057.0
+  },
+  "positive_topics": 26,
+  "topics": 28
+}

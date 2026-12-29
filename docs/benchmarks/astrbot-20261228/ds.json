@@ -1,0 +1,126 @@
+{
+  "total": 203,
+  "traces": 69,
+  "tasks": [
+    {
+      "case": 1,
+      "n": 4,
+      "hits": 4,
+      "passages": 6
+    },
+    {
+      "case": 2,
+      "n": 1,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 3,
+      "n": 3,
+      "hits": 3,
+      "passages": 11
+    },
+    {
+      "case": 4,
+      "n": 1,
+      "hits": 1,
+      "passages": 5
+    },
+    {
+      "case": 5,
+      "n": 1,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 6,
+      "n": 4,
+      "hits": 4,
+      "passages": 13
+    },
+    {
+      "case": 7,
+      "n": 1,
+      "hits": 1,
+      "passages": 5
+    },
+    {
+      "case": 8,
+      "n": 6,
+      "hits": 6,
+      "passages": 29
+    },
+    {
+      "case": 9,
+      "n": 1,
+      "hits": 1,
+      "passages": 5
+    },
+    {
+      "case": 10,
+      "n": 1,
+      "hits": 1,
+      "passages": 4
+    },
+    {
+      "case": 11,
+      "n": 1,
+      "hits": 1,
+      "passages": 4
+    },
+    {
+      "case": 12,
+      "n": 1,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 13,
+      "n": 2,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 14,
+      "n": 1,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 15,
+      "n": 0,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 16,
+      "n": 3,
+      "hits": 3,
+      "passages": 12
+    },
+    {
+      "case": 17,
+      "n": 1,
+      "hits": 1,
+      "passages": 4
+    },
+    {
+      "case": 18,
+      "n": 1,
+      "hits": 1,
+      "passages": 2
+    },
+    {
+      "case": 19,
+      "n": 1,
+      "hits": 0,
+      "passages": 0
+    },
+    {
+      "case": 20,
+      "n": 1,
+      "hits": 1,
+      "passages": 4
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "control": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 10,
+    "bodies": 9,
+    "jointly_positive": 10,
+    "jointly_positive_bodies": 9,
+    "missed_positive": [
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8333333333333334,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.9166666666666665,
+    "performance": {
+      "top1": 8,
+      "first_match": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        4,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.7292,
+      "successful": 12,
+      "p50_ms": 6207.0,
+      "p95_ms": 7893,
+      "phase_medians": {
+        "candidates": 30.0,
+        "discovery_ms": 1105.5,
+        "fetch_ms": 3927.0,
+        "fetched": 3.0,
+        "passage_embed_ms": 591.0,
+        "pre_rank_ms": 170.5,
+        "query_embed_ms": 37.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 123.0
+      },
+      "early_finishes": 0,
+      "documents": {
+        "robots": 16,
+        "http": 26,
+        "moltskin": 16,
+        "timeout": 19,
+        "failed": 3,
+        "snippet": 2,
+        "blocked": 2
+      }
+    },
+    "passages": 35,
+    "body_passages": 22
+  },
+  "pipelined": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 10,
+    "bodies": 9,
+    "jointly_positive": 10,
+    "jointly_positive_bodies": 9,
+    "missed_positive": [
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8333333333333334,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.8333333333333335,
+    "performance": {
+      "top1": 8,
+      "first_match": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        4,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.7292,
+      "successful": 12,
+      "p50_ms": 4115.5,
+      "p95_ms": 6664,
+      "phase_medians": {
+        "candidates": 30.5,
+        "discovery_ms": 1113.0,
+        "embed_overlap_ms": 394.0,
+        "fetch_ms": 1717.0,
+        "fetched": 2.5,
+        "passage_embed_ms": 572.0,
+        "pre_rank_ms": 157.5,
+        "query_embed_ms": 39.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 121.0
+      },
+      "early_finishes": 7,
+      "documents": {
+        "robots": 13,
+        "http": 26,
+        "moltskin": 13,
+        "timeout": 4,
+        "snippet": 3,
+        "failed": 6,
+        "canceled": 17,
+        "blocked": 2
+      }
+    },
+    "passages": 34,
+    "body_passages": 20
+  },
+  "default": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 10,
+    "bodies": 10,
+    "jointly_positive": 10,
+    "jointly_positive_bodies": 10,
+    "missed_positive": [
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8333333333333334,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.9166666666666665,
+    "performance": {
+      "top1": 7,
+      "first_match": [
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.6944,
+      "successful": 12,
+      "p50_ms": 4072.0,
+      "p95_ms": 6481,
+      "phase_medians": {
+        "candidates": 29.5,
+        "discovery_ms": 1095.5,
+        "embed_overlap_ms": 379.5,
+        "fetch_ms": 1713.0,
+        "fetched": 3.0,
+        "passage_embed_ms": 587.0,
+        "pre_rank_ms": 165.5,
+        "query_embed_ms": 36.5,
+        "refine_ms": 0.0,
+        "rerank_ms": 114.0
+      },
+      "early_finishes": 6,
+      "documents": {
+        "robots": 18,
+        "http": 26,
+        "canceled": 13,
+        "timeout": 4,
+        "failed": 5,
+        "moltskin": 12,
+        "snippet": 3,
+        "blocked": 3
+      }
+    },
+    "passages": 35,
+    "body_passages": 22
+  }
+}

@@ -1,0 +1,640 @@
+[
+  {
+    "id": 1,
+    "group": "publication",
+    "split": "test",
+    "patterns": [
+      "非法出版物",
+      "图书",
+      "[二2]千册|2000册",
+      "经营|解释"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "01d29fcbf0b8950e16c7216c6a1a30b87b0eb594aed7515b8a4bc433c3111a23"
+  },
+  {
+    "id": 2,
+    "group": "finance",
+    "split": "test",
+    "patterns": [
+      "可灵|kling",
+      "快手|kuaishou",
+      "融资|funding|独立"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "01e95f499ee3f250469a841552294aedb059acf17cad4669267e4daeed0a94dd"
+  },
+  {
+    "id": 3,
+    "group": "franchise",
+    "split": "test",
+    "patterns": [
+      "麦当劳|金拱门",
+      "河南",
+      "直营|中信|股权|股东"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "044aea36d0d2e24ea63b33ba3b99421f55e84a0a8bd2a24e4487f77852f0fa16"
+  },
+  {
+    "id": 4,
+    "group": "chip",
+    "split": "test",
+    "patterns": [
+      "strix halo|ryzen ai max|395",
+      "packag|interconnect|infinity fabric",
+      "fan.out|info\\b|die|chiplet"
+    ],
+    "language": "en-US",
+    "query_sha256": "0a9633f1b2618734e8bd2f8a1e699ca32b69e84b5d6a6b3aa401a2422132287e"
+  },
+  {
+    "id": 5,
+    "group": "research",
+    "split": "test",
+    "patterns": [
+      "cacheblend",
+      "kv|key.value",
+      "recomput|compos|attention"
+    ],
+    "language": "en-US",
+    "query_sha256": "0e4bad11858f52688bd2f389f2018174365598b35dafa8c7128d3d0100662676"
+  },
+  {
+    "id": 6,
+    "group": "engine",
+    "split": "test",
+    "patterns": [
+      "brz|gr86|fa24",
+      "掉胶|密封胶|rtv",
+      "油底壳|油底殼|吸油|集滤"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "1392723bb4b7abdb571526b93d2efaaf45245f3293b96397c54df73db50ca205"
+  },
+  {
+    "id": 7,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "日本フィル",
+      "426",
+      "協奏曲|協奏曲第3番"
+    ],
+    "language": "ja-JP",
+    "query_sha256": "147f643ddf8e22c030cdaf91035bebb24f06d112766e179f6ac672a339f4591b"
+  },
+  {
+    "id": 8,
+    "group": "publication",
+    "split": "test",
+    "patterns": [
+      "非法出版物",
+      "认定|标准|界定|出版管理条例",
+      "内部资料|赠送|宣传|免费"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "1a72af19c52cc0a9fb24a5784122f53d9b9849698e15323492125948e195bf95"
+  },
+  {
+    "id": 9,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "张弦|張弦|xian zhang",
+      "齐柏丝坦|zilberstein|齊柏絲坦",
+      "协奏曲|concerto|協奏曲"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "1d7be48cb6a2cde96804b3cdf6750a23f1c91d41b0d3fecfe273fbb7f4c879ae"
+  },
+  {
+    "id": 10,
+    "group": "adapter",
+    "split": "test",
+    "patterns": [
+      "connectx.?6",
+      "dx",
+      "ordering|part number|opn",
+      "crypto|secure boot"
+    ],
+    "language": "en-US",
+    "query_sha256": "1eb62845221e3ab4e913c5418f84bcca9af5232ae869740ed7e3d90e37ff7a8c"
+  },
+  {
+    "id": 11,
+    "group": "product",
+    "split": "test",
+    "patterns": [
+      "幸福傷風素|幸福伤风素",
+      "乙酰氨基酚|撲熱息痛|扑热息痛|paracetamol",
+      "毫克|mg"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "24d33c36ad1590cb5036e8e147264dddcb7fbb9ed7c896c80a542da4fc9134d2"
+  },
+  {
+    "id": 12,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "prokof[iy]|prokofj",
+      "concerto (no\\.? ?)?3|third piano concerto",
+      "2027",
+      "china|beijing|shanghai|hong kong|taipei"
+    ],
+    "language": "en-US",
+    "query_sha256": "29e5a5a13e0beb43fa8ade215155e65e90d1df9aa5d394c00823e6c001e90635"
+  },
+  {
+    "id": 13,
+    "group": "compatibility",
+    "split": "test",
+    "patterns": [
+      "\\bp60\\b",
+      "fido|passkey",
+      "bluetooth|ble\\b|蓝牙"
+    ],
+    "language": "en-US",
+    "query_sha256": "334adacbe4e3dcc471a0efdf3eb53c298a61a2e7a166f86be4ce3a8ff0a5657a"
+  },
+  {
+    "id": 14,
+    "group": "character",
+    "split": "test",
+    "patterns": [
+      "grok|xai",
+      "ani",
+      "金发|双马尾|哥特|精灵耳"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "354df27342d3f031d39a5e26f3b9bc7147cfc2a59b99d55170b577e42cfb92e9"
+  },
+  {
+    "id": 15,
+    "group": "aftermarket",
+    "split": "test",
+    "patterns": [
+      "汽车后市场",
+      "消费",
+      "145|商消费函|改装"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "38b73256bfdc72316ea77a658136a95cc5e7318f39a8db65c4a18a9d4cfb4fe6"
+  },
+  {
+    "id": 16,
+    "group": "emissions",
+    "split": "test",
+    "patterns": [
+      "candle",
+      "paraffin|beeswax|soy",
+      "emission|particle|formaldehyde|pollut"
+    ],
+    "language": "en-US",
+    "query_sha256": "3a7c05d8a638e9f0beb951eb8c0f2751662e0bf04dd883d42ef022153b8f62fa"
+  },
+  {
+    "id": 17,
+    "group": "firmware",
+    "split": "test",
+    "patterns": [
+      "immortalwrt",
+      "owut",
+      "server|sysupgrade|升级"
+    ],
+    "language": "en-US",
+    "query_sha256": "4021ba53edb6e4d32b33a2143b634099785d43381bd905bde061482255b09c74"
+  },
+  {
+    "id": 18,
+    "group": "appliance",
+    "split": "test",
+    "patterns": [
+      "xgs\\s*138",
+      "sophos",
+      "port|throughput|gbps|gbe"
+    ],
+    "language": "en-US",
+    "query_sha256": "44e3757c82576d0d830b142e44c69fa3a7e2263aa1499f62b33a36946d1bcdb9"
+  },
+  {
+    "id": 19,
+    "group": "slang",
+    "split": "test",
+    "patterns": [
+      "飞八分",
+      "梗|来源|出处|意思|谐音"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "528d8519b226fd9e6a1007bc2bf07dc990f2700fd10f8c7677a7e348ca1e0b95"
+  },
+  {
+    "id": 20,
+    "group": "certification",
+    "split": "test",
+    "patterns": [
+      "等级测评与检测评估机构",
+      "认证|证书",
+      "一级|二级|三级|级别"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "56bafcb48d49dbe40fe3e9a6aecdc681a8077a82686cb2f2a098c920c90c733a"
+  },
+  {
+    "id": 21,
+    "group": "statistics",
+    "split": "test",
+    "patterns": [
+      "中国|我国",
+      "跌倒",
+      "死亡|丧生",
+      "万|[0-9]+人"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "585e019ffc3ad3007f2bd34d4d030573989d8cdb86b0e591ce4f855570799ec1"
+  },
+  {
+    "id": 22,
+    "group": "certification",
+    "split": "test",
+    "patterns": [
+      "等级测评与检测评估机构",
+      "认证|证书",
+      "第三研究所|三所|发证|颁发"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "5b87ed99902a11fd304f8c60ddc521c632931f4b3bc15cc8be0f3f5ef7bd7028"
+  },
+  {
+    "id": 23,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "berliner philharmoniker|berlin phil",
+      "8\\.? april|april 8|08\\.04",
+      "2027",
+      "prokof"
+    ],
+    "language": "en-US",
+    "query_sha256": "5be05e3b44831e480dea3101d79038471ddad918de7315e463064cf9db508c0e"
+  },
+  {
+    "id": 24,
+    "group": "railway",
+    "split": "test",
+    "patterns": [
+      "京急|京滨急行|京浜急行",
+      "脱轨|脱線|出轨",
+      "原因|调查|調査",
+      "2026|令和8"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "5e6f62b915f38e754d99edb6ed07017d1d8890441c0cc076a56a1764dd4aa4da"
+  },
+  {
+    "id": 25,
+    "group": "engine",
+    "split": "test",
+    "patterns": [
+      "brz|gr86|fa24",
+      "rtv",
+      "pickup|strainer",
+      "pressure|test|bench"
+    ],
+    "language": "en-US",
+    "query_sha256": "5f118c74ea3f89183e90bd0fe0c2853e4193608ef1c167673537c6097f8111ee"
+  },
+  {
+    "id": 26,
+    "group": "appliance",
+    "split": "test",
+    "patterns": [
+      "60f",
+      "forti(gate|net)",
+      "port|throughput|gbps|soc4"
+    ],
+    "language": "en-US",
+    "query_sha256": "63256554666ea62085765e16139614755467befb67b5be99bd70ab3b8824d28f"
+  },
+  {
+    "id": 27,
+    "group": "engine",
+    "split": "test",
+    "patterns": [
+      "brz|gr86|fa24",
+      "oil pan|baffle",
+      "verus|killer b|pressure"
+    ],
+    "language": "en-US",
+    "query_sha256": "64af6abdb7b5d89131b5173d51eb910c38bff552fc6af3ff39331366b570854e"
+  },
+  {
+    "id": 28,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "prokof",
+      "noseda|sumino",
+      "klavierkonzert|piano concerto",
+      "2027"
+    ],
+    "language": "de-DE",
+    "query_sha256": "66342bce888ca044529e1352d43df909444244a7783fb02e90428fbbb5e052cd"
+  },
+  {
+    "id": 29,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "普罗科菲耶夫|普羅高菲夫|prokof[iy]|prokofj",
+      "第三钢琴协奏曲|第3钢琴协奏曲|piano concerto (no\\.? ?)?3",
+      "2027"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "705f717b86fbac9305b42b552b811e9cbd8a40942968f5fa6c5d65540b6242c0"
+  },
+  {
+    "id": 30,
+    "group": "engine",
+    "split": "test",
+    "patterns": [
+      "rtv|oil pressure",
+      "pickup|oil|track|brz"
+    ],
+    "language": "en-US",
+    "query_sha256": "76ec6e170d2e31c401edc4422cec0ab8e071c41ec266895e8f483c2f6dd7cab4",
+    "site": "900brz.com"
+  },
+  {
+    "id": 31,
+    "group": "slang",
+    "split": "test",
+    "patterns": [
+      "fable",
+      "ai|模型",
+      "分成|分钱|分配|美元|收益"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "7b7ebcacc4aade5728b4b60f900c97d1f9c2b926904cbdc6fc0c4e45a06911e2"
+  },
+  {
+    "id": 32,
+    "group": "statistics",
+    "split": "test",
+    "patterns": [
+      "浴室|卫生间|洗澡",
+      "滑倒|摔倒|跌倒",
+      "死亡|丧生",
+      "万|[0-9]+人"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "830eb033bbc0518388fe5b5fd69f5b8d4fa43639ffd346f4a51825d6e806b5fd"
+  },
+  {
+    "id": 33,
+    "group": "concert",
+    "split": "test",
+    "patterns": [
+      "普罗科菲耶夫|prokof[iy]|prokofj",
+      "2027",
+      "协奏曲|concerto"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "8614a9abd9a3f221880a55f3013b564e64ee235db338db84b1f7b1bd94772440",
+    "site": "cnso.com.cn"
+  },
+  {
+    "id": 34,
+    "group": "compatibility",
+    "split": "test",
+    "patterns": [
+      "fido|webauthn|security key",
+      "bluetooth|\\bble\\b",
+      "windows|macos|linux",
+      "support|compatib"
+    ],
+    "language": "en-US",
+    "query_sha256": "8a99ad4a0472a5324fb4e0090f1951df82b69463204e243ee56ebf0bb795bfd7"
+  },
+  {
+    "id": 35,
+    "group": "camera",
+    "split": "test",
+    "patterns": [
+      "尼康|nikon",
+      "引闪|闪光灯",
+      "cls|漫展|串闪|乱闪"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "8bac862f70d663c63b44b695d0806924dc4e6f6f4e36a7d95a778fd10f330f55"
+  },
+  {
+    "id": 36,
+    "group": "android",
+    "split": "test",
+    "patterns": [
+      "图标|图案",
+      "通知栏|状态栏",
+      "蜗牛|螺旋|旋涡|漩涡|圆圈"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "966fe119ea094f5c5cc5388e41e8a66a6dd44ffdc69421946bb6d6eff7eafc96"
+  },
+  {
+    "id": 37,
+    "group": "certification",
+    "split": "test",
+    "patterns": [
+      "涉密信息系统集成",
+      "资质",
+      "甲级",
+      "乙级"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "9cb26e237b82d1bf83bd3a696ae2ecdc6c7e790fd9d5c0351d8d23d78b561ce0"
+  },
+  {
+    "id": 38,
+    "group": "logo",
+    "split": "test",
+    "patterns": [
+      "vs ?code|visual studio code",
+      "copilot",
+      "model",
+      "pick|icon|logo|infinity"
+    ],
+    "language": "en-US",
+    "query_sha256": "9e36bb1727c4388a1815e3beea5107bc062e5ab14f93b35b5360538569a5a608"
+  },
+  {
+    "id": 39,
+    "group": "appliance",
+    "split": "test",
+    "patterns": [
+      "xgs",
+      "fan",
+      "speed|nois|silent|loud|rpm"
+    ],
+    "language": "en-US",
+    "query_sha256": "aa1a84873ea5a0109587dd2ec181a57f0cd34c550e343b9ac1f803a26bfd095d"
+  },
+  {
+    "id": 40,
+    "group": "lake",
+    "split": "test",
+    "patterns": [
+      "西湖",
+      "莫独擅|莫獨擅",
+      "碑|铭|銘|记|記"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "ab64bbd7d92b34c6745fffa46b620667390dc6e535ec19437f129acf11296258"
+  },
+  {
+    "id": 41,
+    "group": "circuits",
+    "split": "test",
+    "patterns": [
+      "约翰逊|约翰森|johnson|庄松|庄生",
+      "计数器|counter",
+      "环|寄存器|移位|时序|电路|shift|ring"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "b56d8af3d3b2ce50fcd740473e95dc8c208fa3524051cff4a981877086fb4ef0"
+  },
+  {
+    "id": 42,
+    "group": "lake",
+    "split": "test",
+    "patterns": [
+      "西湖",
+      "申遗|申遺|遗产|遺產",
+      "碑",
+      "题名景观|題名景觀"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "b797320ef5db8f6d5fbe0ab00e48e773a452e43611767b584da34d4b2a31054f"
+  },
+  {
+    "id": 43,
+    "group": "history",
+    "split": "test",
+    "patterns": [
+      "比夫拉|比亚法拉|比亚弗拉|biafra|尼日利亚",
+      "埃及|egypt",
+      "飞行员|米格|pilot|mig-"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "c39030c488f9e8320c3299a386d0f175c985267fb1e6755e4048d9b615658263"
+  },
+  {
+    "id": 44,
+    "group": "slang",
+    "split": "test",
+    "patterns": [
+      "dario|达里奥",
+      "篮子",
+      "anthropic|claude"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "cc13214508be86e919dad313643cba99f07a1be1ad3e3c351aabf9854d3cb409"
+  },
+  {
+    "id": 45,
+    "group": "franchise",
+    "split": "test",
+    "patterns": [
+      "麦当劳|金拱门",
+      "河南",
+      "直营|加盟|特许"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "cef6be86359a5c027aca85673b75a88fba68b31f6c3e8f1bed041a686aee3a6a"
+  },
+  {
+    "id": 46,
+    "group": "cities",
+    "split": "test",
+    "patterns": [
+      "新一线",
+      "西安",
+      "2026",
+      "排行|排名|榜单|名单"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "d116e4382191c7f1ce3539f37c0678d821ea19f5493215d1d6c3786e763fc805"
+  },
+  {
+    "id": 47,
+    "group": "mini_pc",
+    "split": "test",
+    "patterns": [
+      "q100.?e60",
+      "噢易|os-easy|欧易|o.?e",
+      "cpu|处理器|核|线程"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "e31fe5f4bea28e07c7b266fba2ead1803fb3f2ca65d01b2842560be971bca8a0"
+  },
+  {
+    "id": 48,
+    "group": "chip",
+    "split": "test",
+    "patterns": [
+      "cerebras",
+      "wear|lifespan|life span|degrad",
+      "chip|wafer|wse"
+    ],
+    "language": "en-US",
+    "query_sha256": "f196962cc7b97df2ec6c86e7a82612f3747597fd9e0b020f357c4098d5539192"
+  },
+  {
+    "id": 49,
+    "group": "slang",
+    "split": "test",
+    "patterns": [
+      "卖气差",
+      "漫展|同人|cp\\b"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "f22f368e3143e9ce5b59cf7d845aade4e3fbe6b84053f8bb05ac6d16a296789a"
+  },
+  {
+    "id": 50,
+    "group": "algorithms",
+    "split": "test",
+    "patterns": [
+      "动态规划|dp\\b",
+      "放假|假期",
+      "概率|期望|天数"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "f9a083c539497031f150c8ea804093125b9bba304d4baecb146548ca27f0e278"
+  },
+  {
+    "id": 51,
+    "group": "compatibility",
+    "split": "test",
+    "patterns": [
+      "chrome|chromium",
+      "linux",
+      "bluetooth|\\bble\\b",
+      "fido|security key"
+    ],
+    "language": "en-US",
+    "query_sha256": "fa96a22789cb96bf21b754c70a80b31aca3c7f939db99ef38ae50f0cac22dab6"
+  },
+  {
+    "id": 52,
+    "group": "logo",
+    "split": "test",
+    "patterns": [
+      "ai|人工智能",
+      "logo|图标|标志",
+      "无穷|无限|∞"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "fcd2289a6d1b8322430bfd3e9c1c6259aab667af88b0bb8c1750911d0bdbf712"
+  }
+]

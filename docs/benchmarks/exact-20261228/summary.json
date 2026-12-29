@@ -1,0 +1,607 @@
+{
+  "base-dev": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 5,
+    "hits": 6,
+    "bodies": 6,
+    "jointly_positive": 5,
+    "jointly_positive_bodies": 5,
+    "missed_positive": [],
+    "no_reference": [],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 2.8,
+    "gw_mean_passages_on_positive": 2.6,
+    "performance": {
+      "top1": 5,
+      "first_match": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "mrr_at_5": 0.8667,
+      "successful": 6,
+      "p50_ms": 8491.0,
+      "p95_ms": 16673,
+      "phase_medians": {}
+    },
+    "passages": 14,
+    "body_passages": 12
+  },
+  "base-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 11,
+    "bodies": 11,
+    "jointly_positive": 11,
+    "jointly_positive_bodies": 11,
+    "missed_positive": [
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.9166666666666666,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 3.4166666666666665,
+    "performance": {
+      "top1": 9,
+      "first_match": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.8125,
+      "successful": 12,
+      "p50_ms": 12427.5,
+      "p95_ms": 18341,
+      "phase_medians": {}
+    },
+    "passages": 41,
+    "body_passages": 34
+  },
+  "control-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 8,
+    "bodies": 8,
+    "jointly_positive": 8,
+    "jointly_positive_bodies": 8,
+    "missed_positive": [
+      7,
+      8,
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.6666666666666666,
+    "passes_80_percent": false,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.4166666666666665,
+    "performance": {
+      "top1": 7,
+      "first_match": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.625,
+      "successful": 12,
+      "p50_ms": 10516.5,
+      "p95_ms": 13129,
+      "phase_medians": {}
+    },
+    "passages": 29,
+    "body_passages": 26
+  },
+  "direct-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 8,
+    "bodies": 8,
+    "jointly_positive": 8,
+    "jointly_positive_bodies": 8,
+    "missed_positive": [
+      7,
+      8,
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.6666666666666666,
+    "passes_80_percent": false,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.5,
+    "performance": {
+      "top1": 7,
+      "first_match": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.625,
+      "successful": 11,
+      "p50_ms": 6552.0,
+      "p95_ms": 9494,
+      "phase_medians": {
+        "candidates": 10,
+        "discovery_ms": 1781,
+        "fetch_ms": 2971,
+        "fetched": 3,
+        "passage_embed_ms": 685,
+        "pre_rank_ms": 109,
+        "query_embed_ms": 39,
+        "refine_ms": 0,
+        "rerank_ms": 133
+      }
+    },
+    "passages": 30,
+    "body_passages": 24
+  },
+  "hybrid-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 11,
+    "bodies": 10,
+    "jointly_positive": 11,
+    "jointly_positive_bodies": 10,
+    "missed_positive": [
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.9166666666666666,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 3.0833333333333335,
+    "performance": {
+      "top1": 8,
+      "first_match": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        5,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.7528,
+      "successful": 12,
+      "p50_ms": 6514.0,
+      "p95_ms": 8902,
+      "phase_medians": {
+        "candidates": 30.0,
+        "discovery_ms": 1807.5,
+        "fetch_ms": 4500.0,
+        "fetched": 3.5,
+        "passage_embed_ms": 683.5,
+        "pre_rank_ms": 156.5,
+        "query_embed_ms": 40.5,
+        "refine_ms": 0.0,
+        "rerank_ms": 140.5
+      }
+    },
+    "passages": 37,
+    "body_passages": 24
+  },
+  "multi-dev": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 5,
+    "hits": 6,
+    "bodies": 4,
+    "jointly_positive": 5,
+    "jointly_positive_bodies": 4,
+    "missed_positive": [],
+    "no_reference": [],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 2.8,
+    "gw_mean_passages_on_positive": 3.2,
+    "performance": {
+      "top1": 4,
+      "first_match": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "mrr_at_5": 0.75,
+      "successful": 6,
+      "p50_ms": 6774.0,
+      "p95_ms": 8368,
+      "phase_medians": {
+        "candidates": 33.5,
+        "discovery_ms": 1494.0,
+        "fetch_ms": 4500.0,
+        "fetched": 1.0,
+        "passage_embed_ms": 335.0,
+        "pre_rank_ms": 156.0,
+        "query_embed_ms": 37.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 67.5
+      }
+    },
+    "passages": 18,
+    "body_passages": 7
+  },
+  "multi-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 11,
+    "bodies": 9,
+    "jointly_positive": 11,
+    "jointly_positive_bodies": 9,
+    "missed_positive": [
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.9166666666666666,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.8333333333333335,
+    "performance": {
+      "top1": 7,
+      "first_match": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        5,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.725,
+      "successful": 12,
+      "p50_ms": 7028.5,
+      "p95_ms": 8999,
+      "phase_medians": {
+        "candidates": 33.0,
+        "discovery_ms": 1724.0,
+        "fetch_ms": 4500.0,
+        "fetched": 2.5,
+        "passage_embed_ms": 506.0,
+        "pre_rank_ms": 166.5,
+        "query_embed_ms": 38.0,
+        "refine_ms": 0.0,
+        "rerank_ms": 90.0
+      }
+    },
+    "passages": 34,
+    "body_passages": 16
+  },
+  "new-dev": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 5,
+    "hits": 4,
+    "bodies": 4,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 4,
+    "missed_positive": [
+      1
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 2.8,
+    "gw_mean_passages_on_positive": 2.8,
+    "performance": {
+      "top1": 4,
+      "first_match": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mrr_at_5": 0.6667,
+      "successful": 6,
+      "p50_ms": 7151.5,
+      "p95_ms": 10071,
+      "phase_medians": {
+        "candidates": 10.0,
+        "discovery_ms": 3195.0,
+        "fetch_ms": 3151.5,
+        "fetched": 3.0,
+        "passage_embed_ms": 586.5,
+        "pre_rank_ms": 98.5,
+        "query_embed_ms": 37.0,
+        "rerank_ms": 90.5
+      }
+    },
+    "passages": 14,
+    "body_passages": 11
+  },
+  "new-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 9,
+    "bodies": 9,
+    "jointly_positive": 9,
+    "jointly_positive_bodies": 9,
+    "missed_positive": [
+      7,
+      8,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.75,
+    "passes_80_percent": false,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 2.4166666666666665,
+    "performance": {
+      "top1": 8,
+      "first_match": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.6833,
+      "successful": 12,
+      "p50_ms": 6852.0,
+      "p95_ms": 7712,
+      "phase_medians": {
+        "candidates": 10.0,
+        "discovery_ms": 1789.5,
+        "fetch_ms": 3715.0,
+        "fetched": 4.0,
+        "passage_embed_ms": 690.5,
+        "pre_rank_ms": 105.5,
+        "query_embed_ms": 38.0,
+        "rerank_ms": 140.5
+      }
+    },
+    "passages": 29,
+    "body_passages": 23
+  },
+  "proxy-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 0,
+    "bodies": 0,
+    "jointly_positive": 0,
+    "jointly_positive_bodies": 0,
+    "missed_positive": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.0,
+    "passes_80_percent": false,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 0.0,
+    "performance": {
+      "top1": 0,
+      "first_match": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mrr_at_5": 0,
+      "successful": 0,
+      "p50_ms": 53.5,
+      "p95_ms": 7778,
+      "phase_medians": {}
+    },
+    "passages": 0,
+    "body_passages": 0
+  },
+  "v1-dev": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 5,
+    "hits": 4,
+    "bodies": 3,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 3,
+    "missed_positive": [
+      1
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 2.8,
+    "gw_mean_passages_on_positive": 2.2,
+    "performance": {
+      "top1": 3,
+      "first_match": [
+        0,
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mrr_at_5": 0.5556,
+      "successful": 6,
+      "p50_ms": 6326.5,
+      "p95_ms": 13359,
+      "phase_medians": {
+        "candidates": 10.0,
+        "discovery_ms": 2358.5,
+        "fetch_ms": 3658.5,
+        "fetched": 3.0,
+        "passage_embed_ms": 541.0,
+        "pre_rank_ms": 112.0,
+        "query_embed_ms": 38.5,
+        "rerank_ms": 94.5
+      }
+    },
+    "passages": 11,
+    "body_passages": 7
+  },
+  "v2-dev": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 5,
+    "hits": 4,
+    "bodies": 3,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 3,
+    "missed_positive": [
+      1
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 2.8,
+    "gw_mean_passages_on_positive": 2.2,
+    "performance": {
+      "top1": 4,
+      "first_match": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mrr_at_5": 0.6667,
+      "successful": 6,
+      "p50_ms": 7113.5,
+      "p95_ms": 10666,
+      "phase_medians": {
+        "candidates": 10.0,
+        "discovery_ms": 3785.0,
+        "fetch_ms": 3717.0,
+        "fetched": 2.5,
+        "passage_embed_ms": 435.0,
+        "pre_rank_ms": 85.5,
+        "query_embed_ms": 37.5,
+        "rerank_ms": 96.0
+      }
+    },
+    "passages": 11,
+    "body_passages": 6
+  },
+  "verified-test": {
+    "measured": 12,
+    "comparable": 12,
+    "ds_positive": 12,
+    "hits": 10,
+    "bodies": 10,
+    "jointly_positive": 10,
+    "jointly_positive_bodies": 10,
+    "missed_positive": [
+      13,
+      15
+    ],
+    "no_reference": [],
+    "relative_coverage": 0.8333333333333334,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.25,
+    "gw_mean_passages_on_positive": 3.1666666666666665,
+    "performance": {
+      "top1": 8,
+      "first_match": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mrr_at_5": 0.7361,
+      "successful": 12,
+      "p50_ms": 6750.0,
+      "p95_ms": 8701,
+      "phase_medians": {
+        "candidates": 29.5,
+        "discovery_ms": 2078.0,
+        "fetch_ms": 4500.0,
+        "fetched": 4.0,
+        "passage_embed_ms": 784.0,
+        "pre_rank_ms": 160.5,
+        "query_embed_ms": 43.5,
+        "refine_ms": 0.0,
+        "rerank_ms": 155.5
+      }
+    },
+    "passages": 38,
+    "body_passages": 28
+  }
+}

@@ -1,0 +1,9 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 5878, "embed": false, "rerank": false, "proxy": false, "engine_proxies": [], "direct": ["baidu", "so360", "sogou"], "engines": "baidu,so360,sogou", "source_grace": "1200ms", "balanced_fetch": "4500ms", "document_proxy": false, "fetch_grace": null, "browser_engines": "baidu,so360,sogou", "bing_format": "rss"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":5131,"official":false,"proxy":false,"snippets":0,"source":"baidu","stage":"candidates","status":302}
+{"case":"python","links":8,"marker":1,"mode":"moltskin","ms":5914,"official":true,"proxy":false,"snippets":5,"source":"baidu","stage":"candidates"}
+{"case":"museum","links":7,"marker":1,"mode":"moltskin","ms":1290,"official":true,"proxy":false,"snippets":1,"source":"baidu","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":136,"official":false,"proxy":false,"snippets":0,"source":"so360","stage":"candidates","status":302}
+{"case":"python","error":"blocked_or_changed_location","links":0,"marker":0,"mode":"moltskin","ms":380,"official":false,"proxy":false,"snippets":0,"source":"so360","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":5160,"official":false,"proxy":false,"snippets":0,"source":"sogou","stage":"candidates","status":302}
+{"case":"python","error":"blocked_or_changed_location","links":0,"marker":0,"mode":"moltskin","ms":5375,"official":false,"proxy":false,"snippets":0,"source":"sogou","stage":"candidates"}
+{"stage": "shutdown", "browser_exit": 0}

@@ -1,0 +1,6 @@
+{"stage": "survey", "name": "bing", "proxy": false, "ms": 4038, "status": 200, "blocked": false, "links": 7, "docs": true, "relevant": false, "ready": true, "navigated": true}
+{"stage": "survey", "name": "sogou", "proxy": false, "ms": 1521, "status": 200, "blocked": true, "links": 0, "docs": false, "relevant": false, "ready": true, "navigated": true}
+{"stage": "survey", "name": "baidu", "proxy": false, "ms": 8028, "status": 200, "blocked": false, "links": 0, "docs": false, "relevant": false, "ready": true, "navigated": true}
+{"stage": "survey", "name": "quark", "proxy": false, "ms": 1563, "status": 200, "blocked": false, "links": 9, "docs": false, "relevant": true, "ready": false, "navigated": true}
+{"stage": "survey", "name": "yandex", "proxy": false, "ms": 1521, "status": 200, "blocked": true, "links": 0, "docs": false, "relevant": false, "ready": false, "navigated": true}
+{"stage": "survey", "name": "naver", "proxy": false, "ms": 8022, "status": 200, "blocked": false, "links": 17, "docs": false, "relevant": true, "ready": false, "navigated": true}

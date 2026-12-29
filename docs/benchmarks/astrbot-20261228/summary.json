@@ -1,0 +1,125 @@
+{
+  "dev0": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 4,
+    "hits": 6,
+    "bodies": 6,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 4,
+    "missed_positive": [],
+    "no_reference": [],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.3541666666666665,
+    "gw_mean_passages_on_positive": 3.25,
+    "passages": 19,
+    "body_passages": 14,
+    "median_ms": 10701.0,
+    "first_hits": 6,
+    "sources_by_task": {
+      "so360:moltskin": 6,
+      "sogou": 1
+    },
+    "passages_by_kind": {
+      "moltskin": 12,
+      "snippet": 5,
+      "http": 2
+    },
+    "successful_lookups": 6,
+    "tabs": 36
+  },
+  "dev1": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 4,
+    "hits": 6,
+    "bodies": 6,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 4,
+    "missed_positive": [],
+    "no_reference": [],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.3541666666666665,
+    "gw_mean_passages_on_positive": 3.75,
+    "passages": 24,
+    "body_passages": 17,
+    "median_ms": 10585.0,
+    "first_hits": 6,
+    "sources_by_task": {
+      "bing:moltskin": 6,
+      "so360:moltskin": 6
+    },
+    "passages_by_kind": {
+      "moltskin": 15,
+      "snippet": 7,
+      "http": 2
+    },
+    "successful_lookups": 6,
+    "tabs": 48
+  },
+  "dev2": {
+    "measured": 6,
+    "comparable": 6,
+    "ds_positive": 4,
+    "hits": 6,
+    "bodies": 6,
+    "jointly_positive": 4,
+    "jointly_positive_bodies": 4,
+    "missed_positive": [],
+    "no_reference": [],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 3.3541666666666665,
+    "gw_mean_passages_on_positive": 3.75,
+    "passages": 25,
+    "body_passages": 19,
+    "median_ms": 10755.0,
+    "first_hits": 5,
+    "sources_by_task": {
+      "bing:moltskin": 6,
+      "so360:moltskin": 6
+    },
+    "passages_by_kind": {
+      "moltskin": 17,
+      "snippet": 6,
+      "http": 2
+    },
+    "successful_lookups": 6,
+    "tabs": 48
+  },
+  "final": {
+    "measured": 14,
+    "comparable": 13,
+    "ds_positive": 9,
+    "hits": 13,
+    "bodies": 13,
+    "jointly_positive": 9,
+    "jointly_positive_bodies": 9,
+    "missed_positive": [],
+    "no_reference": [
+      15
+    ],
+    "relative_coverage": 1.0,
+    "passes_80_percent": true,
+    "ds_mean_passages_on_positive": 4.092592592592593,
+    "gw_mean_passages_on_positive": 3.888888888888889,
+    "passages": 52,
+    "body_passages": 34,
+    "median_ms": 13910,
+    "first_hits": 11,
+    "sources_by_task": {
+      "bing": 1,
+      "so360:moltskin": 13,
+      "bing:moltskin": 12
+    },
+    "passages_by_kind": {
+      "http": 13,
+      "snippet": 18,
+      "moltskin": 21
+    },
+    "successful_lookups": 13,
+    "tabs": 110
+  }
+}

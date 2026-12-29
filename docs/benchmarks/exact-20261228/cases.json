@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "split": "dev",
+    "patterns": [
+      "上海",
+      "合乘|顺风车",
+      "废止|失效"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "d3044ffeb9faaf9e7a4d00043e77f4e2cb747175f59168890342325aaa7a4c03"
+  },
+  {
+    "id": 2,
+    "split": "dev",
+    "patterns": [
+      "modern",
+      "system.on.chip|soc",
+      "design",
+      "arm"
+    ],
+    "language": "en-US",
+    "query_sha256": "4789b9d051ba1ac4ce38ef056ca325ae4e88a6db885940e0c122a9c6ccc43e80"
+  },
+  {
+    "id": 3,
+    "split": "dev",
+    "patterns": [
+      "ssd|固态硬盘",
+      "模型|专家|moe",
+      "训练|预取|映射"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "c21a57c0a9e94f935a8f3f5e6458eeecfd487e4f51dd230319fc6ab89cc994ea"
+  },
+  {
+    "id": 4,
+    "split": "dev",
+    "patterns": [
+      "ddr4",
+      "rdimm|服务器内存",
+      "32\\s*g|64\\s*g",
+      "价格|报价|涨价|元"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "3d5f289871bc54c88f2e5c404e081def28df59354fd000128012e69ba2534979"
+  },
+  {
+    "id": 5,
+    "split": "dev",
+    "patterns": [
+      "汽车改装",
+      "办法|管理"
+    ],
+    "language": "zh-CN",
+    "site": "miit.gov.cn",
+    "query_sha256": "03c496a1766bd9d2eba73a1032f471d5f545614925d41ce5480c026aec297a8d"
+  },
+  {
+    "id": 6,
+    "split": "dev",
+    "patterns": [
+      "钱塘江大桥|下沙大桥",
+      "净空|净高|净宽",
+      "\\d.*米"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "a89a8a59773c45c8a4b079daf1376bea1100e97b435952f1d5b72c35780deb57"
+  },
+  {
+    "id": 7,
+    "split": "test",
+    "patterns": [
+      "网络安全专用产品|计算机信息系统安全专用产品",
+      "销售许可证",
+      "停止|不再|取消"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "11ddf50821b8c5fa9f9d9750fb982e76d89c012c51ee9e153efc2cf5ea06c592"
+  },
+  {
+    "id": 8,
+    "split": "test",
+    "patterns": [
+      "h200|b200|rubin",
+      "hbm",
+      "bandwidth|带宽",
+      "tb/s|tbps|tb\\/sec"
+    ],
+    "language": "en-US",
+    "query_sha256": "108f184767c7cac2492a1be74802d6854af69da5cd84bd437907ecd684cb672c"
+  },
+  {
+    "id": 9,
+    "split": "test",
+    "patterns": [
+      "改装项目清单",
+      "二类|第二类",
+      "14|十四"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "2b4a93af4e4dede289353679ee7951e3cf12c6888d367d075dd86b7f40417606"
+  },
+  {
+    "id": 10,
+    "split": "test",
+    "patterns": [
+      "mflashkv",
+      "闪存|flash|ssd",
+      "m4|apple|苹果"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "c515bb196269289dd30c6bb86323a0b2b4f50679aa5d5ba7d4a2c4bc96d33ed3"
+  },
+  {
+    "id": 11,
+    "split": "test",
+    "patterns": [
+      "ddr4|ddr5",
+      "价格|行情",
+      "涨|跌|降",
+      "2026|12月"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "d71052437e6b0e105bdb470bcde67a08f6f1d276423844d8763589aa911686ba"
+  },
+  {
+    "id": 12,
+    "split": "test",
+    "patterns": [
+      "三评西湖十景",
+      "碑记|碑文",
+      "蔡云超"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "b54b49b101b22d60df9403c09f38630b3adad0ca0d50a42057f647d04337fb50"
+  },
+  {
+    "id": 13,
+    "split": "test",
+    "patterns": [
+      "joviandss",
+      "high availability|failover|ha cluster",
+      "license|licence|licensing"
+    ],
+    "language": "en-US",
+    "query_sha256": "26d23b772d2d9f168e2662f80ba9334c23ab4fe993d76bd9858dd92c53c78590"
+  },
+  {
+    "id": 14,
+    "split": "test",
+    "patterns": [
+      "玻璃基板|glass (?:core )?substrate",
+      "英特尔|intel|absolics",
+      "量产|产能|production|manufacturing",
+      "202[5-9]|2030"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "5a310ad2e9fbe870ae55d725b5c2c445879e11968fa0c8f786b2f1a82682b690"
+  },
+  {
+    "id": 15,
+    "split": "test",
+    "patterns": [
+      "小米|澎湃|hyperos",
+      "状态栏|通知图标",
+      "省略号|聚合|折叠"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "c95b8e2bc756fa849616c560557612191799e6473dcbcf1b71c7be333119b4c9"
+  },
+  {
+    "id": 16,
+    "split": "test",
+    "patterns": [
+      "南京",
+      "12\\.5|十二点五|净高",
+      "万吨|24米|深水航道"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "1a1da2654755a5c5c89549cfe9308e2277a9ce608f4794813665446dd3ea8cfb"
+  },
+  {
+    "id": 17,
+    "split": "test",
+    "patterns": [
+      "海力士|hynix",
+      "hma|ddr4",
+      "命名|编码|料号|编号|part number"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "12ae0820c2e3023e20a0dae07cd4293f00148165e748e3e39efc4e4bf2134016"
+  },
+  {
+    "id": 18,
+    "split": "test",
+    "patterns": [
+      "安全可靠测评",
+      "cpu|处理器|操作系统|数据库",
+      "有效期|等级|级|年内"
+    ],
+    "language": "zh-CN",
+    "query_sha256": "7dd7f4b0a9f9a0f9a9a60353cc08f9e462c8a835d9f81eb1d7135f3bb1b0d10a"
+  }
+]

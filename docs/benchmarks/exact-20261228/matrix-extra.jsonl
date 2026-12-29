@@ -1,0 +1,14 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 5672, "embed": false, "rerank": false, "proxy": false, "engine_proxies": ["abcnyheter", "searchmysite"], "direct": [], "engines": "bing,abcnyheter,searchmysite", "source_grace": "1200ms"}
+{"case":"python","links":10,"marker":0,"mode":"http","ms":403,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates","status":200}
+{"case":"python","links":10,"marker":0,"mode":"moltskin","ms":1766,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates"}
+{"case":"museum","links":10,"marker":0,"mode":"http","ms":272,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates","status":200}
+{"case":"museum","links":10,"marker":0,"mode":"moltskin","ms":2676,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates"}
+{"case":"python","links":10,"marker":4,"mode":"http","ms":2875,"official":true,"proxy":true,"snippets":9,"source":"abcnyheter","stage":"candidates","status":200}
+{"case":"python","links":10,"marker":4,"mode":"moltskin","ms":5269,"official":true,"proxy":true,"snippets":9,"source":"abcnyheter","stage":"candidates"}
+{"case":"museum","links":10,"marker":2,"mode":"http","ms":2629,"official":true,"proxy":true,"snippets":3,"source":"abcnyheter","stage":"candidates","status":200}
+{"case":"museum","links":10,"marker":2,"mode":"moltskin","ms":2689,"official":true,"proxy":true,"snippets":3,"source":"abcnyheter","stage":"candidates"}
+{"case":"python","links":1,"marker":0,"mode":"http","ms":1496,"official":false,"proxy":true,"snippets":1,"source":"searchmysite","stage":"candidates","status":200}
+{"case":"python","links":1,"marker":0,"mode":"moltskin","ms":2648,"official":false,"proxy":true,"snippets":1,"source":"searchmysite","stage":"candidates"}
+{"case":"museum","links":3,"marker":0,"mode":"http","ms":547,"official":false,"proxy":true,"snippets":3,"source":"searchmysite","stage":"candidates","status":200}
+{"case":"museum","links":3,"marker":0,"mode":"moltskin","ms":582,"official":false,"proxy":true,"snippets":3,"source":"searchmysite","stage":"candidates"}
+{"stage": "shutdown", "browser_exit": 0}

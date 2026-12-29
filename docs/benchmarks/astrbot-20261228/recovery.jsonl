@@ -1,0 +1,6 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 4039, "embed": false, "rerank": false, "proxy": false}
+{"stage": "tabs", "when": "start", "counts": [1, 1]}
+{"stage": "recovery", "name": "js", "mode": "auto", "via": null, "chars": 0, "links": 0, "truncated": false, "blocked": false, "hit": false, "ms": 9582, "status": 400, "error": "expected a public HTTP(S) URL on a standard port"}
+{"stage": "recovery", "name": "github", "mode": "auto", "via": "http", "chars": 2414, "links": 91, "truncated": false, "blocked": false, "hit": true, "ms": 6456, "status": 200, "error": null}
+{"stage": "tabs", "when": "end", "counts": [1, 1], "unchanged": true}
+{"stage": "shutdown", "opened": 4, "closed": 4, "profiles_stopped": 2, "gw_exit": 0, "browser_exit": 0}

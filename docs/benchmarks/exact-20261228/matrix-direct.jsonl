@@ -1,0 +1,10 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 3855, "embed": false, "rerank": false, "proxy": false, "engine_proxies": [], "direct": [], "engines": "bing,baidu,naver"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":198,"official":false,"proxy":false,"snippets":0,"source":"bing","stage":"candidates","status":302}
+{"case":"python","links":10,"marker":0,"mode":"moltskin","ms":1503,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates"}
+{"case":"museum","links":10,"marker":0,"mode":"moltskin","ms":1971,"official":true,"proxy":false,"snippets":10,"source":"bing","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":139,"official":false,"proxy":false,"snippets":0,"source":"baidu","stage":"candidates","status":200}
+{"case":"python","links":8,"marker":4,"mode":"moltskin","ms":1327,"official":true,"proxy":false,"snippets":6,"source":"baidu","stage":"candidates"}
+{"case":"museum","links":7,"marker":3,"mode":"moltskin","ms":1775,"official":true,"proxy":false,"snippets":0,"source":"baidu","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":752,"official":false,"proxy":false,"snippets":0,"source":"naver","stage":"candidates","status":200}
+{"case":"python","links":0,"marker":0,"mode":"moltskin","ms":7731,"official":false,"proxy":false,"snippets":0,"source":"naver","stage":"candidates"}
+{"stage": "shutdown", "browser_exit": 0}

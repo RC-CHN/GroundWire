@@ -1,0 +1,16 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 5262, "embed": true, "rerank": true, "proxy": false, "engine_proxies": ["bing"], "direct": [], "engines": "bing,sogou,duckduckgo"}
+{"stage": "tabs", "when": "start", "counts": [1, 1, 1]}
+{"stage": "eval", "case": 7, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 7778, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 8, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 75, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 9, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 54, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 10, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 40, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 11, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 44, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 12, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 42, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 13, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 43, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 14, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 46, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 15, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 4611, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 16, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 64, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 17, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 53, "status": 503, "error": "all search sources unavailable"}
+{"stage": "eval", "case": 18, "hit": false, "body": false, "results": [], "warnings": [], "timing": {}, "ms": 135, "status": 503, "error": "all search sources unavailable"}
+{"stage": "tabs", "when": "end", "counts": [1, 1, 1], "unchanged": true}
+{"stage": "shutdown", "opened": 4, "closed": 4, "profiles_stopped": 3, "dedicated_tabs": {"bing": 1}, "gw_exit": 0, "browser_exit": 0}

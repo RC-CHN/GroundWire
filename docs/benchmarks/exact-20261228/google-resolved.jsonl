@@ -1,0 +1,4 @@
+{"stage": "startup", "version": "1.0.20", "engine": "Chromium 159.0.8154.59", "ms": 4257, "embed": false, "rerank": false, "proxy": true, "engine_proxies": [], "direct": [], "engines": "google", "source_grace": "1200ms"}
+{"case":"python","error":"url_or_dns_policy","links":0,"marker":0,"mode":"moltskin","ms":13,"official":false,"proxy":true,"snippets":0,"source":"google","stage":"candidates"}
+{"case":"python","links":0,"marker":0,"mode":"http","ms":1054,"official":false,"proxy":true,"snippets":0,"source":"google","stage":"candidates","status":200}
+{"stage": "shutdown", "browser_exit": 0}

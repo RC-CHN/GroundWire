@@ -1,0 +1,25 @@
+services:
+  feeds:
+    image: groundwire:0.1.0-dev
+    command: ["feeds"]
+    environment:
+      GW_DATABASE_URL: postgres://groundwire:${GW_PG_PASSWORD:?Generate a hex password}@db:5432/groundwire?sslmode=disable
+      GW_FEEDS_FILE: /config/feeds.json
+      GW_FEED_RETENTION: ${GW_FEED_RETENTION:-720h}
+      GW_DOCUMENT_PROXY: ${GW_DOCUMENT_PROXY:-}
+      GW_DOCUMENT_FALLBACK_PROXY: ${GW_DOCUMENT_FALLBACK_PROXY:-}
+      GW_DOCUMENT_ROUTES: ${GW_DOCUMENT_ROUTES:-}
+      GW_EMBED_URL: ${GW_EMBED_URL:-}
+      GW_EMBED_MODEL: ${GW_EMBED_MODEL:-}
+      GW_EMBED_KEY: ${GW_EMBED_KEY:-}
+      GW_EMBED_REVISION: ${GW_EMBED_REVISION:-}
+    volumes:
+      - ${GW_FEEDS_FILE:-./deploy/k3s-feeds/feeds.json}:/config/feeds.json:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 40s
+    restart: unless-stopped
